@@ -5,4 +5,4 @@ Welcome to the PygmyHippo wiki!
 We are aiming to make an app that will allow people to enter lottery draws made by event organizers so that they have a fair chance to sign up for that event. See the meeting minutes listed below.
 
 ## **Meeting Minutes**
-1. [Meeting 1]
+1. [Meeting 1](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Meeting-1)
