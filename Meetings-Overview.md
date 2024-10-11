@@ -1,5 +1,6 @@
 # Organization
 _Feel free to edit this if you have thoughts_
+_I realize that this is wrong now with learning about scrums_
 
 ### Order
 |Meeting Chair|Meeting Minutes|
