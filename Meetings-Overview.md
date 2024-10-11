@@ -12,7 +12,7 @@
 ### Roles
 Meetings chair roles: 
 - Before meeting
-  - Create a new page and link it to the meetings list
+  - Create a new page and link it to the meetings list ([Meeting Minutes](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki#meeting-minutes))
   - Prompt team to add topics to the topic list
   - Ensure that deadlines are updated
   - Ensure that the meeting documentation is laid out
