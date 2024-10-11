@@ -1,5 +1,5 @@
 # Organization
-_Feel free to edit this_
+_Feel free to edit this if you have thoughts_
 
 ### Order
 |Meeting Chair|Meeting Minutes|
