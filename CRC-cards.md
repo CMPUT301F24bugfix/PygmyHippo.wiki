@@ -38,11 +38,6 @@
 |:---:|:---:|
 |||
 
-### UserEventLinker
-|Responsibilities|Collaborators|
-|:---:|:---:|
-|||
-
 
 ### OrganizerPermissionModel
 |Responsibilities|Collaborators|
