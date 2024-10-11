@@ -1,0 +1,52 @@
+# Organization
+### Order
+|Meeting Chair|Meeting Minutes|
+|---|---|
+|Jen|James|
+|James|Kori|
+|Kori|katharine|
+|katharine|Avreet|
+|Avreet|Griffin|
+|Griffin|Jen|
+
+### Roles
+Meetings chair roles: 
+- Before meeting
+  - Create a new page and link it to the meetings list
+  - Prompt team to add topics to the topic list
+  - Ensure that deadlines are updated
+  - Ensure that the meeting documentation is laid out
+
+Meeting minutes roles:
+- Note down discussion topics
+
+### General meeting overview:
+1. Team members are called to present:_"What did you do last week?"_, _"What are you doing this week?"_, _"Issues you've encountered?"_.
+2. The chair will go through upcoming deadlines.
+3. The chair will go through the topics, opening the floor to discussion. (Remember to keep the discussion focused)
+4. Round table.
+### Meeting Documentation Format
+```
+## Meeting #number - _date(in format Oct. 10th)_ 
+
+Current chair: name -> Next Chair: name
+
+Current minutes: name -> Next minutes: name
+
+### Attendance
+- [ ] Jen
+- [ ] James
+- [ ] Kori
+- [ ] Katharine
+- [ ] Avreet
+- [ ] Griffin
+
+### Upcoming deadlines
+- deadline 1
+
+### Topics
+- [ ] Topic 1
+
+### Topics Covered
+- Topic 1
+```
