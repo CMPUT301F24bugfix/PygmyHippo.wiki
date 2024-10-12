@@ -14,24 +14,27 @@
 ### AccountModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|||
+|Stores profile information (Name, Pronouns, Email, Phone number, picture)|
+|Manages roles user has|
+|Connects account to device ID for easy sign in|
 
 ### AccountController
 |Responsibilities|Collaborators|
 |:---|:---:|
-|||
+|Allows user to update roles|<a href="#AccountModel">AccountModel</a>|
+|Allows user to update profile informations||
 
 
 ### AccountView 
 |Responsibilities|Collaborators|
 |:---|:---:|
-|||
+|Displays profile information on the app screen|<a href="#AccountModel">AccountModel</a>|
 
 
 ### AccountEditView 
 |Responsibilities|Collaborators|
 |:---|:---:|
-|||
+|Displays allows editing of the profile information|<a href="#AccountModel">AccountModel</a>|
 
 ### UserPermissionModel
 |Responsibilities|Collaborators|
