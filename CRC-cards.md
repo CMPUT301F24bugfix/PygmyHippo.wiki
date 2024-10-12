@@ -83,14 +83,14 @@
 |Remove any images|
 |Remove facilites|
 
-# Database and Search
-
-### SearchModel
-
-### SearchController
-
-### SearchView
+# Database
 
 ### DBConnector
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Connects to the Firestore database||
 
 ### DBHandler
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Contains functionality to query the Firestore database with add/remove/update ddocuments|<a href="#DBConnector">DBConnector</a>|
