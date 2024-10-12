@@ -52,14 +52,18 @@
 ### UserPermissionModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Allows users to join events|<a href="#EventController">EventController</a>|
+|Allows users to join events|<a href="#UserEventLinker">UserEventLinker</a>|
 |Join events based of QR codes||
 
 
 ### OrganizerPermissionModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|||
+|Create event||
+|Edit associated event||
+|Create and store QR code hash data in the database||
+|Create and manage a facility |<a href="#FaciltyController">FaciltyController</a>|
+|Manage a lottery for an event|<a href="#EventOrganizerView">EventOrganizerView</a>|
 
 
 ### AdminPermissionModel
@@ -84,5 +88,4 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Contains functionality to query the Firestore database with add/remove/update ddocuments|<a href="#DBConnector">DBConnector</a>|
-|Handles notifications for updates in the database||
 |Handles notifications for updates in the database||
