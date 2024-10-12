@@ -1,13 +1,3 @@
->## template class
->|Responsibilities|Collaborators|
->|:---|:---:|
->|Resp1|<a href="#template-class-2">Template Class 2</a>|
->
->## template class 2
->|Responsibilities|Collaborators|
->|:---|:---:|
->|Resp1||
-
 # Events
 ### EventModel
 
