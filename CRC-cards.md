@@ -62,7 +62,8 @@
 ### UserPermissionModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|||
+|Allows users to join events|<a href="#EventController">EventController</a>|
+|Join events based of QR codes||
 
 
 ### OrganizerPermissionModel
