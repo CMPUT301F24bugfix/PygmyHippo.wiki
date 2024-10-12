@@ -84,4 +84,5 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Contains functionality to query the Firestore database with add/remove/update ddocuments|<a href="#DBConnector">DBConnector</a>|
-|Handkes notifications to to ||
+|Handles notifications for updates in the database||
+|Handles notifications for updates in the database||
