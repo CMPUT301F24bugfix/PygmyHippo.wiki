@@ -6,3 +6,8 @@ We are aiming to make an app that will allow people to enter lottery draws made 
 
 ## **Meeting Minutes**
 1. [Meeting 1](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Test-note-1)
+
+## **Project 2**
+1. [Product Backlog]
+2. [Storyboard](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Storyboard)
+3. [Object-Oriented Analysis]
