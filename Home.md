@@ -10,4 +10,4 @@ We are aiming to make an app that will allow people to enter lottery draws made 
 ## **Project 2**
 1. [Product Backlog]
 2. [Storyboard](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Storyboard)
-3. [Object-Oriented Analysis]
+3. [Object-Oriented Analysis](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/CRC-cards)
