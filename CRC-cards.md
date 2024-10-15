@@ -9,8 +9,8 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Sends notification to entrants: selected/canceled/waitlisted/etc. (Organizer)|<a href="#EventPageModel">EventPageModel</a>|
-|Add/remove/update entrants (Organizer)|<a href="#EventPageView">EventPageView</a>|
-|Runs lottery: initial draw/replacement/etc. (Organizer)|<a href="#DBHandler">DBHandler</a>|
+|Add/remove/update entrants (Organizer)|<a href="#DBHandler">DBHandler</a>|
+|Runs lottery: initial draw/replacement/etc. (Organizer)||
 |Accept or decline invitation (User)||
 |Delete event (Admin)||
 |Change information regarding event (Organizer/Admin)||
@@ -26,6 +26,7 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Edit fields for poster, event name, description, date, time, location|<a href="#EventPageController">EventPageController</a>|
+||<a href="#EventPageModel">EventPageModel</a>|
 
 # My Events Page
 ### MyEventsPageModel
@@ -39,32 +40,31 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Queries for events associated with user-ID|<a href="#MyEventsPageModel">MyEventsPageModel</a>|
-|Updates statuses|<a href="#MyEventsPageView">MyEventsPageView</a>|
-||<a href="#DBHandler">DBHandler</a>|
+|Updates statuses|<a href="#DBHandler">DBHandler</a>|
 
 ### MyEventsPageView
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Shows list of events invited/signed-up/waitlisted|<a href="#MyEventsPageController">MyEventsPageController</a>|
+||<a href="#MyEventsPageModel">MyEventsPageModel</a>|
 
 # All Page
 ### AllPageModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Stores all users/events/images in database|<a href="#DBHandler">DBHandler</a>|
+|Keeps all users/events/images in database|<a href="#AllPageController">AllPageController</a>|
 
 ### AllPageController
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Queries/updates databases for users/events/images|<a href="#DBHandler">DBHandler</a>|
 |Remove specific user/event/image|<a href="#AllPageModel">AllPageModel</a>|
-||<a href="#AllPageView">AllPageView</a>|
 
 ### AllPageView
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays users/events/images in a list format|<a href="#AllPageController">AllPageController</a>|
-|Has options for deleting individual images/events/users/hash data||
+|Has options for deleting individual images/events/users/hash data|<a href="#AllPageModel">AllPageModel</a>|
 
 # Facilities
 
@@ -79,12 +79,13 @@
 |:---|:---:|
 |Allows the organizer to create or delete (only delete for admin)|<a href="#DBHandler">DBHandler</a>|
 |Allows organizer to update information about the facility |<a href="#FaciltyPageController">FaciltyPageController</a>|
-|Stores facility information in the database|<a href="#FaciltyPageView">FaciltyPageView</a>|
+|Stores facility information in the database||
 
 ### FaciltyPageView
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays facility information on the app screen|<a href="#FaciltyPageController">FaciltyPageController</a>|
+||<a href="#FaciltyPageModel">FaciltyPageModel</a>|
 
 # Accounts and Permissions
 ### AccountPageModel
@@ -99,19 +100,20 @@
 |:---|:---:|
 |Allows user to update roles|<a href="#AccountPageModel">AccountPageModel</a>|
 |Allows user to update profile informations|<a href="#DBHandler">DBHandler</a>|
-|Updates Account information in the database|<a href="#AccountPageView ">AccountPageView </a>|
-||<a href="#AccountPageEditView ">AccountPageEditView</a>|
+|Updates Account information in the database||
 
 
 ### AccountPageView 
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays profile information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
+||<a href="#AccountPageModel">AccountPageModel</a>|
 
 ### AccountPageEditView 
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays allows editing of the profile information|<a href="#AccountPageController">AccountPageController</a>|
+||<a href="#AccountPageModel">AccountPageModel</a>|
 
 
 ### UserPermissionModel
