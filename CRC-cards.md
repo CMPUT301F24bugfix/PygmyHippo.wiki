@@ -2,15 +2,15 @@
 ### EventPageModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Keeps poster, qr-code hashcode, event description, waitlist max size, organizer-ID, location|EventController|
+|Keeps poster, qr-code hashcode, event description, waitlist max size, organizer-ID, location|<a href="#EventPageController">EventPageController</a>|
 |Keeps entrants with their user-ID, status (signed-up/invited/etc.), and location||
 
 ### EventPageController
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Sends notification to entrants: selected/canceled/waitlisted/etc. (Organizer)|EventPageModel|
-|Add/remove/update entrants (Organizer)|EventPageView|
-|Runs lottery: initial draw/replacement/etc. (Organizer)|DBHandler|
+|Sends notification to entrants: selected/canceled/waitlisted/etc. (Organizer)|<a href="#EventPageModel">EventPageModel</a>|
+|Add/remove/update entrants (Organizer)|<a href="#EventPageView">EventPageView</a>|
+|Runs lottery: initial draw/replacement/etc. (Organizer)|<a href="#DBHandler">DBHandler</a>|
 |Accept or decline invitation (User)||
 |Delete event (Admin)||
 |Change information regarding event (Organizer/Admin)||
@@ -18,41 +18,59 @@
 ### EventPageView
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Displays poster, event name, description, date, time, location, qr-code|EventPageController|
+|Displays poster, event name, description, date, time, location, qr-code|<a href="#EventPageController">EventPageController</a>|
 |Button for accessing organizer's facility profile||
 |Displays relevant event actions for current permissions||
 
 ### EventPageEditView
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Edit fields for poster, event name, description, date, time, location|EventPageController|
+|Edit fields for poster, event name, description, date, time, location|<a href="#EventPageController">EventPageController</a>|
 
 # My Events Page
 ### MyEventsPageModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Keeps user-ID|MyEventsPageController|
+|Keeps user-ID|<a href="#MyEventsPageController">MyEventsPageController</a>|
 |Keeps events associated with the user-ID||
 |Keeps status of each event (waitlisted/signed-up/etc.)||
 
 ### MyEventsPageController
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Queries for events associated with user-ID|MyEventsPageModel|
-|Updates statuses|MyEventsPageView|
-||DBHandler|
+|Queries for events associated with user-ID|<a href="#MyEventsPageModel">MyEventsPageModel</a>|
+|Updates statuses|<a href="#MyEventsPageView">MyEventsPageView</a>|
+||<a href="#DBHandler">DBHandler</a>|
 
 ### MyEventsPageView
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Shows list of events invited/signed-up/waitlisted|MyEventsPageController|
+|Shows list of events invited/signed-up/waitlisted|<a href="#MyEventsPageController">MyEventsPageController</a>|
+
+# All Page
+### AllPageModel
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Keeps all users/events/images in database||
+
+### AllPageController
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Queries/updates databases for users/events/images|<a href="#DBHandler">DBHandler</a>|
+|Remove specific user/event/image|<a href="#AllPageModel">AllPageModel</a>|
+
+### AllPageView
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Displays users/events/images in a list format|<a href="#AllPageController">AllPageController</a>|
+|Has options for deleting individual images/events/users||
 
 # Facilities
 
 ### FaciltyPageModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Keeps name, profile-pic, location, email, phone number.|FaciltyPageController|
+|Keeps name, profile-pic, location, email, phone number.|<a href="#FaciltyPageController">FaciltyPageController</a>|
 
 ### FaciltyPageController
 |Responsibilities|Collaborators|
