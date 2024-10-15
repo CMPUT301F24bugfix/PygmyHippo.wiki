@@ -71,12 +71,13 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Keeps name, profile-pic, location, email, phone number.|<a href="#FaciltyPageController">FaciltyPageController</a>|
+|Stores id of the organizer that owns it||
 
 ### FaciltyPageController
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Allows user to update roles||
-|Allows user to update profile informations||
+|Allows the organizer to create or delete (only delete for admin)||
+|Allows organizer to update information about the facility ||
 
 ### FaciltyPageView
 |Responsibilities|Collaborators|
@@ -121,7 +122,7 @@
 |:---|:---:|
 |Create event|<a href="#EventPageView">EventPageView</a>|
 |Edit associated event|<a href="#EventPageEditView">EventPageEditView</a>|
-|Create and store QR code hash data in the database|<a href="#FaciltyController">FaciltyController</a>|
+|Create and store QR code hash data in the database|<a href="#FaciltyPageController">FaciltyPageController</a>|
 |Create and manage a facility ||
 |Manage a lottery for an event||
 
@@ -131,8 +132,8 @@
 |:---|:---:|
 |Browse all events|<a href="#EventPageController">EventPageController</a>|
 |Remove selected event|<a href="#DBHandler">DBHandler</a>|
-|Remove hash data associated with an event|<a href="#OrganizerPermissionModel">OrganizerPermissionModel</a>|
-|Browse all profiles|<a href="#FaciltyPageModel">FaciltyPageModel</a>|
+|Remove hash data associated with an event|<a href="#FaciltyPageController">FaciltyPageController</a>|
+|Browse all profiles|
 |Browse all images|
 |Remove any images|
 |Remove facilites|
