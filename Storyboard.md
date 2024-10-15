@@ -81,8 +81,8 @@ US 02.07.02 As an organizer I want to send notifications to all selected entrant
 
 US 02.07.03 As an organizer I want to send a notification to all cancelled entrants.
 
-## [Admin Preface](https://github.com/user-attachments/assets/d1ef5fec-5f90-4908-93e8-b34f07100997)
-![Admin](https://github.com/user-attachments/assets/d1ef5fec-5f90-4908-93e8-b34f07100997)
+## [Admin Preface](https://github.com/user-attachments/assets/32d58a38-8e81-4c13-8ec0-21a5ec46b583)
+![Admin](https://github.com/user-attachments/assets/32d58a38-8e81-4c13-8ec0-21a5ec46b583)
 
 ### User stories addressed
 
