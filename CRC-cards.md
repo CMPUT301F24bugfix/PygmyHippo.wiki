@@ -51,7 +51,7 @@
 ### AllPageModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Keeps all users/events/images in database||
+|Keeps all users/events/images in database|<a href="#DBHandler">DBHandler</a>|
 
 ### AllPageController
 |Responsibilities|Collaborators|
@@ -113,7 +113,7 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Allows users to join events|<a href="#UserEventLinker">UserEventLinker</a>|
-|Join events based of QR codes|<a href="#DBConnector">DBConnector</a>|
+|Join events based of QR codes|<a href="#DBHandler">DBHandler</a>|
 
 
 ### OrganizerPermissionModel
@@ -121,7 +121,7 @@
 |:---|:---:|
 |Create event|<a href="#FaciltyController">FaciltyController</a>|
 |Edit associated event|<a href="#EventOrganizerView">EventOrganizerView</a>|
-|Create and store QR code hash data in the database|<a href="#DBConnector">DBConnector</a>|
+|Create and store QR code hash data in the database|<a href="#DBHandler">DBHandler</a>|
 |Create and manage a facility ||
 |Manage a lottery for an event||
 
@@ -130,7 +130,7 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Browse all events|<a href="#EventListModel">EventListModel</a>|
-|Remove selected event|<a href="#DBConnector">DBConnector</a>|
+|Remove selected event|<a href="#DBHandler">DBHandler</a>|
 |Remove hash data associated with an event|<a href="#OrganizerPermissionModel">OrganizerPermissionModel</a>|
 |Browse all profiles|<a href="#FaciltyModel">FaciltyModel</a>|
 |Browse all images|
