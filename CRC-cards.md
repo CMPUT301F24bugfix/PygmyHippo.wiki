@@ -113,27 +113,27 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Allows users to join events|<a href="#UserEventLinker">UserEventLinker</a>|
-|Join events based of QR codes||
+|Join events based of QR codes|<a href="#DBConnector">DBConnector</a>|
 
 
 ### OrganizerPermissionModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Create event||
-|Edit associated event||
-|Create and store QR code hash data in the database||
-|Create and manage a facility |<a href="#FaciltyController">FaciltyController</a>|
-|Manage a lottery for an event|<a href="#EventOrganizerView">EventOrganizerView</a>|
+|Create event|<a href="#FaciltyController">FaciltyController</a>|
+|Edit associated event|<a href="#EventOrganizerView">EventOrganizerView</a>|
+|Create and store QR code hash data in the database|<a href="#DBConnector">DBConnector</a>|
+|Create and manage a facility ||
+|Manage a lottery for an event||
 
 
 ### AdminPermissionModel
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Browse all events|<a href="#EventListModel">EventListModel</a>|
-|Remove selected event|someAllaccountsList| <!--- THIS NEEDS TO BE CHANGED ONCE WE GIFTS OUT THE ACCOUNTS LIST --->
-|Remove hash data associated with an event|someAllaccountsList| <!--- THIS NEEDS TO BE CHANGED ONCE WE GIFTS OUT THE ACCOUNTS LIST --->
-|Browse all profiles|<a href="#OrganizerPermissionModel">OrganizerPermissionModel</a>| <!--- This is needed to disassociate the facility from an organizer --->
-|Browse all images|<a href="#FaciltyModel">FaciltyModel</a>|
+|Remove selected event|<a href="#DBConnector">DBConnector</a>|
+|Remove hash data associated with an event|<a href="#OrganizerPermissionModel">OrganizerPermissionModel</a>|
+|Browse all profiles|<a href="#FaciltyModel">FaciltyModel</a>|
+|Browse all images|
 |Remove any images|
 |Remove facilites|
 
