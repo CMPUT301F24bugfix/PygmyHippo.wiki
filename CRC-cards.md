@@ -76,33 +76,35 @@
 ### FaciltyPageController
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Allows the organizer to create or delete (only delete for admin)||
+|Allows the organizer to create or delete (only delete for admin)|<a href="#DBHandler">DBHandler</a>|
 |Allows organizer to update information about the facility ||
+|Stores facility information in the database||
 
 ### FaciltyPageView
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Displays facility information on the app screen||
+|Displays facility information on the app screen|<a href="#FaciltyPageController">FaciltyPageController</a>|
 
 # Accounts and Permissions
 ### AccountPageModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Stores profile information (Name, Pronouns, Email, Phone number, picture)|
+|Stores profile information (Name, Pronouns, Email, Phone number, picture)|<a href="#AccountPageController">AccountPageController</a>|
 |Manages roles user has|
 |Connects account to device ID for easy sign in|
 
 ### AccountPageController
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Allows user to update roles|<a href="#AccountPageModel">AccountPageModel</a>|
+|Allows user to update roles|<a href="#AccountPageModel">AccountPageModel</a>|<a href="#DBHandler">DBHandler</a>|
 |Allows user to update profile informations||
+|Updates Account information in the database||
 
 
 ### AccountPageView 
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Displays profile information on the app screen|<a href="#AccountPageModel">AccountPageModel</a>|
+|Displays profile information on the app screen|<a href="#AccountPageModel">AccountPageModel</a>|<a href="#AccountPageController">AccountPageController</a>|
 
 ### AccountPageEditView 
 |Responsibilities|Collaborators|
@@ -114,7 +116,7 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Allows users to join events|<a href="#EventPageController">EventPageController</a>|
-|Join events based of QR codes||
+|Join events based on QR codes||
 
 
 ### OrganizerPermissionModel
