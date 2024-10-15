@@ -58,6 +58,7 @@
 |:---|:---:|
 |Queries/updates databases for users/events/images|<a href="#DBHandler">DBHandler</a>|
 |Remove specific user/event/image|<a href="#AllPageModel">AllPageModel</a>|
+||<a href="#AllPageView">AllPageView</a>|
 
 ### AllPageView
 |Responsibilities|Collaborators|
@@ -77,8 +78,8 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Allows the organizer to create or delete (only delete for admin)|<a href="#DBHandler">DBHandler</a>|
-|Allows organizer to update information about the facility ||
-|Stores facility information in the database||
+|Allows organizer to update information about the facility |<a href="#FaciltyPageController">FaciltyPageController</a>|
+|Stores facility information in the database|<a href="#FaciltyPageView">FaciltyPageView</a>|
 
 ### FaciltyPageView
 |Responsibilities|Collaborators|
@@ -96,20 +97,21 @@
 ### AccountPageController
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Allows user to update roles|<a href="#AccountPageModel">AccountPageModel</a>|<a href="#DBHandler">DBHandler</a>|
-|Allows user to update profile informations||
-|Updates Account information in the database||
+|Allows user to update roles|<a href="#AccountPageModel">AccountPageModel</a>|
+|Allows user to update profile informations|<a href="#DBHandler">DBHandler</a>|
+|Updates Account information in the database|<a href="#AccountPageView ">AccountPageView </a>|
+||<a href="#AccountPageEditView ">AccountPageEditView</a>|
 
 
 ### AccountPageView 
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Displays profile information on the app screen|<a href="#AccountPageModel">AccountPageModel</a>|<a href="#AccountPageController">AccountPageController</a>|
+|Displays profile information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
 
 ### AccountPageEditView 
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Displays allows editing of the profile information|<a href="#AccountPageModel">AccountPageModel</a>|
+|Displays allows editing of the profile information|<a href="#AccountPageController">AccountPageController</a>|
 
 
 ### UserPermissionModel
