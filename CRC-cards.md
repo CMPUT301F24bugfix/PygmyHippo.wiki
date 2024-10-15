@@ -19,7 +19,7 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays poster, event name, description, date, time, location, qr-code|<a href="#EventPageController">EventPageController</a>|
-|Button for accessing organizer's facility profile||
+|Button for accessing organizer's facility profile|<a href="#EventPageModel">EventPageModel</a>|
 |Displays relevant event actions for current permissions||
 
 ### EventPageEditView
@@ -94,34 +94,34 @@
 ### AccountPageController
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Allows user to update roles|<a href="#AccountModel">AccountModel</a>|
+|Allows user to update roles|<a href="#AccountPageModel">AccountPageModel</a>|
 |Allows user to update profile informations||
 
 
 ### AccountPageView 
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Displays profile information on the app screen|<a href="#AccountModel">AccountModel</a>|
+|Displays profile information on the app screen|<a href="#AccountPageModel">AccountPageModel</a>|
 
 ### AccountPageEditView 
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Displays allows editing of the profile information|<a href="#AccountModel">AccountModel</a>|
+|Displays allows editing of the profile information|<a href="#AccountPageModel">AccountPageModel</a>|
 
 
 ### UserPermissionModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Allows users to join events|<a href="#UserEventLinker">UserEventLinker</a>|
-|Join events based of QR codes|<a href="#DBHandler">DBHandler</a>|
+|Allows users to join events|<a href="#EventPageController">EventPageController</a>|
+|Join events based of QR codes||
 
 
 ### OrganizerPermissionModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Create event|<a href="#FaciltyController">FaciltyController</a>|
-|Edit associated event|<a href="#EventOrganizerView">EventOrganizerView</a>|
-|Create and store QR code hash data in the database|<a href="#DBHandler">DBHandler</a>|
+|Create event|<a href="#EventPageView">EventPageView</a>|
+|Edit associated event|<a href="#EventPageEditView">EventPageEditView</a>|
+|Create and store QR code hash data in the database|<a href="#FaciltyController">FaciltyController</a>|
 |Create and manage a facility ||
 |Manage a lottery for an event||
 
@@ -129,10 +129,10 @@
 ### AdminPermissionModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Browse all events|<a href="#EventListModel">EventListModel</a>|
+|Browse all events|<a href="#EventPageController">EventPageController</a>|
 |Remove selected event|<a href="#DBHandler">DBHandler</a>|
 |Remove hash data associated with an event|<a href="#OrganizerPermissionModel">OrganizerPermissionModel</a>|
-|Browse all profiles|<a href="#FaciltyModel">FaciltyModel</a>|
+|Browse all profiles|<a href="#FaciltyPageModel">FaciltyPageModel</a>|
 |Browse all images|
 |Remove any images|
 |Remove facilites|
