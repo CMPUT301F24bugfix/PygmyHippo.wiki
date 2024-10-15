@@ -51,7 +51,7 @@
 ### AllPageModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Keeps all users/events/images in database|<a href="#DBHandler">DBHandler</a>|
+|Stores all users/events/images in database|<a href="#DBHandler">DBHandler</a>|
 
 ### AllPageController
 |Responsibilities|Collaborators|
@@ -63,7 +63,7 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays users/events/images in a list format|<a href="#AllPageController">AllPageController</a>|
-|Has options for deleting individual images/events/users||
+|Has options for deleting individual images/events/users/hash data||
 
 # Facilities
 
@@ -132,9 +132,9 @@
 ### AdminPermissionModel
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Browse all events|<a href="#EventPageController">EventPageController</a>|
-|Remove selected event|<a href="#DBHandler">DBHandler</a>|
-|Remove hash data associated with an event|<a href="#FaciltyPageController">FaciltyPageController</a>|
+|Browse all events|<a href="#AllPageView">AllPageView</a>|
+|Remove selected event|
+|Remove hash data associated with an event|
 |Browse all profiles|
 |Browse all images|
 |Remove any images|
