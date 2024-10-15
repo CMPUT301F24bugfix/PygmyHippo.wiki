@@ -1,53 +1,95 @@
-# Events
-### EventModel
+# Event Page
+### EventPageModel
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Keeps poster, qr-code hashcode, event description, waitlist max size, organizer-ID, location|EventController|
+|Keeps entrants with their user-ID, status (signed-up/invited/etc.), and location||
 
-### EventController
+### EventPageController
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Sends notification to entrants: selected/canceled/waitlisted/etc. (Organizer)|EventPageModel|
+|Add/remove/update entrants (Organizer)|EventPageView|
+|Runs lottery: initial draw/replacement/etc. (Organizer)|DBHandler|
+|Accept or decline invitation (User)||
+|Delete event (Admin)||
+|Change information regarding event (Organizer/Admin)||
 
-### EventView 
+### EventPageView
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Displays poster, event name, description, date, time, location, qr-code|EventPageController|
+|Button for accessing organizer's facility profile||
+|Displays relevant event actions for current permissions||
 
-### EventEditView 
+### EventPageEditView
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Edit fields for poster, event name, description, date, time, location|EventPageController|
 
-### EventOrganizerView 
+# My Events Page
+### MyEventsPageModel
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Keeps user-ID|MyEventsPageController|
+|Keeps events associated with the user-ID||
+|Keeps status of each event (waitlisted/signed-up/etc.)||
 
-### EventListModel 
+### MyEventsPageController
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Queries for events associated with user-ID|MyEventsPageModel|
+|Updates statuses|MyEventsPageView|
+||DBHandler|
 
-### EventListController
-
-### EventListView 
+### MyEventsPageView
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Shows list of events invited/signed-up/waitlisted|MyEventsPageController|
 
 # Facilities
 
-### FaciltyModel
+### FaciltyPageModel
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Keeps name, profile-pic, location, email, phone number.|FaciltyPageController|
 
-### FaciltyController
+### FaciltyPageController
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Allows user to update roles||
+|Allows user to update profile informations||
 
-### FaciltysView
+### FaciltyPageView
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Displays facility information on the app screen||
 
 # Accounts and Permissions
-### AccountModel
+### AccountPageModel
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Stores profile information (Name, Pronouns, Email, Phone number, picture)|
 |Manages roles user has|
 |Connects account to device ID for easy sign in|
 
-### AccountController
+### AccountPageController
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Allows user to update roles|<a href="#AccountModel">AccountModel</a>|
 |Allows user to update profile informations||
 
 
-### AccountView 
+### AccountPageView 
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays profile information on the app screen|<a href="#AccountModel">AccountModel</a>|
 
-
-### AccountEditView 
+### AccountPageEditView 
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays allows editing of the profile information|<a href="#AccountModel">AccountModel</a>|
+
 
 ### UserPermissionModel
 |Responsibilities|Collaborators|
