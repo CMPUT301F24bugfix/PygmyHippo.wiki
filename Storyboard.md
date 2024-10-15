@@ -1,8 +1,9 @@
 ## User Preface
-![image](https://github.com/user-attachments/assets/2d4d8503-73bc-4baf-8377-fee3e89c6dcd)
+![User](https://github.com/user-attachments/assets/e27b65c7-9d55-4e80-ab82-c2f58c47868f)
 
 ## Organizer Preface
-![image](https://github.com/user-attachments/assets/1f36c1e9-9b18-4718-b2bd-3e8f4bfb83aa)
+![Organiser](https://github.com/user-attachments/assets/06628b40-ddad-4d96-b94d-9d6a7ca5b1cc)
 
 ## Admin Preface
-![image](https://github.com/user-attachments/assets/2f8d7897-5032-41a7-a3d3-b85bb56baffd)
+![Admin](https://github.com/user-attachments/assets/d1ef5fec-5f90-4908-93e8-b34f07100997)
+
