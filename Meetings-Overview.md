@@ -22,6 +22,7 @@ Meetings chair roles:
 
 Meeting minutes roles:
 - Note down discussion topics
+- If sprint meeting recorded notes on sprint plan 
 
 ### General meeting overview:
 1. Team members are called to present:_"What did you do last week?"_, _"What are you doing this week?"_, _"Issues you've encountered?"_.
@@ -48,7 +49,8 @@ Current minutes: name -> Next minutes: name
 - deadline 1
 
 ### Topics
-- [ ] Topic 1
+- Topic 1
+- Round Table
 
 ### Topics Covered
 - Topic 1
