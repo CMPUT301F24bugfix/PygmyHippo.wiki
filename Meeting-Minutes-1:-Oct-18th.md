@@ -16,7 +16,7 @@ Current minutes: Griffin-> Next minutes: Kori
 
 ### Topics
 - What has everyone done so far?
-- When should the next sprint end on Oct 22nd, or Oct 25th?
+- When should the next sprint end Oct 22nd, or Oct 25th?
 - Sprint Planning
    - Planning user stories we want to complete by the end of the sprint
 - Round table
