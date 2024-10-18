@@ -5,12 +5,12 @@ _I realize that this is wrong now with learning about scrums_
 ### Order
 |Meeting Chair|Meeting Minutes|
 |---|---|
-|Jen|Griffin|
+|katharine|Griffin|
 |Griffin|Kori|
-|Kori|katharine|
-|katharine|Avreet|
+|Kori|Jen|
+|Jen|Avreet|
 |Avreet|James|
-|James|Jen|
+|James|katharine|
 
 ### Roles
 Meetings chair roles: 
