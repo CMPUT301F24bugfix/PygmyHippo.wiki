@@ -3,16 +3,16 @@ Current chair: Katharine-> Next Chair: Griffin
 Current minutes: Griffin-> Next minutes: Kori
 
 ### Attendance
-- [ ] Jen
-- [ ] James
-- [ ] Kori
-- [ ] Katharine
+- [X] Jen
+- [X] James
+- [X] Kori
+- [X] Katharine
 - [ ] Avreet
-- [ ] Griffin
+- [X] Griffin
 
 ### Upcoming deadlines
 - Project Part 3: Nov 1st (14 days)
-- Sprint 1 End: Oct 22nd or Oct 25th?
+- Sprint 1 End: Oct 23rd (Every Wednesday)
 
 ### Topics
 - What has everyone done so far?
