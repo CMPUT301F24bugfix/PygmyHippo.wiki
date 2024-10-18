@@ -1,4 +1,4 @@
-Current chair: name -> Next Chair: Griffin
+Current chair: Katharine-> Next Chair: Griffin
 
 Current minutes: Griffin-> Next minutes: Kori
 
@@ -19,6 +19,7 @@ Current minutes: Griffin-> Next minutes: Kori
 - When should the next sprint end on Oct 22nd, or Oct 25th?
 - Sprint Planning
    - Planning user stories we want to complete by the end of the sprint
+- Round table
 
 ### Topics Covered
 - Topic 1
