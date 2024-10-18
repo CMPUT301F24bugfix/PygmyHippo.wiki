@@ -27,5 +27,7 @@ Current minutes: Griffin-> Next minutes: Kori
 - Round table
 - Next chair + minutes
 
+- using github (merge conflicts, peer review, branching(!!), etc)
+
 ### Topics Covered
-- Topic 1
+- Topic 1 
