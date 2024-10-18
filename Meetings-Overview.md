@@ -30,7 +30,7 @@ Meeting minutes roles:
 4. Round table.
 ### Meeting Documentation Format
 ```
-TITLE: Meeting #number - date(in format Oct. 10th)
+TITLE: Meeting Minutes #number: date(in format Oct. 10th)
 
 Current chair: name -> Next Chair: name
 
