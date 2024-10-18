@@ -23,7 +23,7 @@ Welcome to the PygmyHippo wiki!
    - Object-Oriented Design
    - Product Backlog
    - User Interface Mockups and Storyboard Sequences
-   - Sprint Planning and Reviews
+   - [Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Sprint-Planning-and-Reviews)
    - Demonstration
    -  Tools Used
 - Part 4
