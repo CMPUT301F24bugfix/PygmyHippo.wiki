@@ -28,6 +28,17 @@ No QR code user story was mentioned either but we should probably implement that
 
 ## All User Stories 
 Arranged by story points
+|Index|
+|---|
+|[Story Point 1](#Story-Point-1)|
+|[Story Point 2](#Story-Point-2)|
+|[Story Point 3](#Story-Point-3)|
+|[Story Point 4](#Story-Point-4)|
+|[Story Point 5](#Story-Point-5)|
+|[Story Point 6](#Story-Point-6)|
+|[Story Point 7](#Story-Point-7)|
+|[Story Point 8](#Story-Point-8)|
+
 ### [Story Point 1](https://github.com/CMPUT301F24bugfix/PygmyHippo/labels/StoryPoints-1)
 |Number|User Stories|Risk Level|Story Points|
 |:---|:---|:---:|:---:|
