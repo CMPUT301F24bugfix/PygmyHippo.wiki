@@ -1,3 +1,3 @@
 Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
 
-## Sprint 1: Oct 18 - Oct 23 (or Oct 25)
+# Sprint 1: Oct 18 - Oct 23 (or Oct 25)
