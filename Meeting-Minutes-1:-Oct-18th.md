@@ -20,6 +20,7 @@ Current minutes: Griffin-> Next minutes: Kori
 - Sprint Planning
    - Planning user stories we want to complete by the end of the sprint
 - Round table
+- Next chair + minutes
 
 ### Topics Covered
 - Topic 1
