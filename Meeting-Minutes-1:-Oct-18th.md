@@ -1,6 +1,6 @@
-Current chair: name -> Next Chair: name
+Current chair: name -> Next Chair: Griffin
 
-Current minutes: Griffin-> Next minutes: name
+Current minutes: Griffin-> Next minutes: Kori
 
 ### Attendance
 - [ ] Jen
