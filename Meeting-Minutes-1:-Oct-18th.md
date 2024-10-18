@@ -21,7 +21,9 @@ Current minutes: Griffin-> Next minutes: Kori
    - Planning user stories we want to complete by the end of the sprint
 - Strategy for using github 
    - work on our parts + avoid merge conflicts
-   - branchs
+   - branches
+   -  Peer review before merging (what does that look like?)
+   -  merge release schedule
 - Round table
 - Next chair + minutes
 
