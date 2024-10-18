@@ -1,8 +1,6 @@
-TITLE: Meeting #number - date(in format Oct. 10th)
-
 Current chair: name -> Next Chair: name
 
-Current minutes: name -> Next minutes: name
+Current minutes: Griffin-> Next minutes: name
 
 ### Attendance
 - [ ] Jen
@@ -13,10 +11,14 @@ Current minutes: name -> Next minutes: name
 - [ ] Griffin
 
 ### Upcoming deadlines
-- deadline 1
+- Project Part 3: Nov 1st (14 days)
+- Sprint 1 End: Oct 22nd or Oct 25th?
 
 ### Topics
-- [ ] Topic 1
+- What has everyone done so far?
+- When should the next sprint end on Oct 22nd, or Oct 25th?
+- Sprint Planning
+   - Planning user stories we want to complete by the end of the sprint
 
 ### Topics Covered
 - Topic 1
