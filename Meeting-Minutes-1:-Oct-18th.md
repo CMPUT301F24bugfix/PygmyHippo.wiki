@@ -19,6 +19,9 @@ Current minutes: Griffin-> Next minutes: Kori
 - When should the next sprint end Oct 22nd, or Oct 25th?
 - Sprint Planning
    - Planning user stories we want to complete by the end of the sprint
+- Strategy for using github 
+   - work on our parts + avoid merge conflicts
+   - branchs
 - Round table
 - Next chair + minutes
 
