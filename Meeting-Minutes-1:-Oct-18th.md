@@ -24,10 +24,9 @@ Current minutes: Griffin-> Next minutes: Kori
    - branches
    -  Peer review before merging (what does that look like?)
    -  merge release schedule
+   - using github (merge conflicts, peer review, branching(!!), etc)
 - Round table
 - Next chair + minutes
-
-- using github (merge conflicts, peer review, branching(!!), etc)
 
 ### Topics Covered
 - Topic 1 
