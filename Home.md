@@ -6,8 +6,10 @@ Welcome to the PygmyHippo wiki!
 - [Meeting Minutes 1](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Meeting-Minutes-1:-Oct-18th)
 
 ## PR Approved Standard
-- approved by minimum 2 people
-- unit testing and UI testing shown and explained 
+- Approved by minimum 2 people
+- Unit testing and UI testing shown and explained
+- Known issues documented
+- _please add anything else you think is necessary_
 
 
 ## Sprint Planning
