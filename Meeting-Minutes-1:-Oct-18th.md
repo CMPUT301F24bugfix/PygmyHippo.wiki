@@ -53,10 +53,12 @@ Griffin: Thoughts on the database, firebase storing files
    - Jennifer: 
    - James: Database,  US 03.04.01, US 03.05.01
 
+
 - Protocol for work:
    1. Issue is created and added to the project board with an assignee
-   2. Branch is created off issue on the project
-   3. Work is completed
+   2. Branch is created off issue on the project board
+      - Issue is move to the ``In Progress`` column in the project board
+   3. Issue is resolved
       - Issue is addressed
       - Unit tests are created and verbose testing is completed
       - Junit UI tests are created and verbose testing is completed
@@ -71,7 +73,9 @@ Griffin: Thoughts on the database, firebase storing files
       - Work is updated in [UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
    4. PR
       - Detailed description pull request is completed explicitly showing how step 3 and 4 were completed
+      - Move the issue to the ``In Review`` column in the project board
    5. Approval + Merge
+      - Ensure all comments on PR are reviewed and addressed
       - At least 2 others have reviewed and approved you're request
 
 - Protocol for PR approval and merging:
@@ -84,12 +88,11 @@ Griffin: Thoughts on the database, firebase storing files
       - Coding style guides are followed for comments, and class and function headers
       - Clear code, comments, documentation, and no logical bugs in the code
       - Acceptance criteria are added to the issue in the project board
-      - Work is updated in the storyboard
-      - Work is updated in the CRC cards
-      - Work is updated in [UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
+      - Updated in the storyboard
+      - Updated in the CRC cards
+      - Updated in [UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
    2. PR is approved
       - If 2 or more approvals are complete PR can be merged
-
 
 
 
