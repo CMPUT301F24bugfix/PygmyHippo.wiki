@@ -2,8 +2,13 @@ Welcome to the PygmyHippo wiki!
 
 [Project Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
-## **Meeting Minutes**
+## Meeting Minutes
 - [Meeting Minutes 1](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Meeting-Minutes-1:-Oct-18th)
+
+## PR Approved Standard
+- approved by minimum 2 people
+- unit testing and UI testing shown and explained 
+
 
 ## Sprint Planning
 - [Part 3: Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Sprint-Planning-and-Reviews)
