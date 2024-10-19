@@ -5,10 +5,42 @@ Welcome to the PygmyHippo wiki!
 ## Meeting Minutes
 - [Meeting Minutes 1](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Meeting-Minutes-1:-Oct-18th)
 
-## PR Approved Standard
-- Approved by minimum 2 people
-- Unit testing and UI testing shown and explained
-- Known issues documented
+## Protocol for work:
+   1. Issue is created and added to the project board with an assignee
+   2. Branch is created off issue on the project
+   3. Work is completed
+      - Issue is addressed
+      - Unit tests are created and verbose testing is completed
+      - Junit UI tests are created and verbose testing is completed
+      - Known issues are documented
+      - Future TODOs are documented
+      - Coding style guides are followed for comments, and class and function headers
+      - Clear code, comments, documentation, and no logical bugs in the code
+   4. Per PR
+      - Acceptance criteria are added to the issue in the project board
+      - Work is updated in the storyboard
+      - Work is updated in the CRC cards
+      - Work is updated in [UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
+   4. PR
+      - Detailed description pull request is completed explicitly showing how step 3 and 4 where completed
+   5. Approval + Merge
+      - At least 2 others have reviewed and approved you're request
+
+## Protocol for PR approval and merging:
+   1. Review if work is completed: 
+      - Issue is addressed
+      - Unit tests are created and verbose testing is completed
+      - Junit UI tests are created and verbose testing is completed
+      - Known issues are documented
+      - Future TODOs are documented
+      - Coding style guides are followed for comments, and class and function headers
+      - Clear code, comments, documentation, and no logical bugs in the code
+      - Acceptance criteria are added to the issue in the project board
+      - Work is updated in the storyboard
+      - Work is updated in the CRC cards
+      - Work is updated in [UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
+   2. PR is approved
+      - If 2 or more approvals are complete PR can be merged
 
 
 ## Sprint Planning
