@@ -9,7 +9,6 @@ Welcome to the PygmyHippo wiki!
 - Approved by minimum 2 people
 - Unit testing and UI testing shown and explained
 - Known issues documented
-- _please add anything else you think is necessary_
 
 
 ## Sprint Planning
