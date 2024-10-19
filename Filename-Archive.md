@@ -1,4 +1,4 @@
-Contains all the file names used as we work on our parts.* 
+Contains all the file names used as we work on our parts
 * o prefix indicates files for organizer
 * e prefix indicates files for entrants
 * a prefix indicates files for admin
