@@ -70,7 +70,7 @@ Griffin: Thoughts on the database, firebase storing files
       - Work is updated in the CRC cards
       - Work is updated in [UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
    4. PR
-      - Detailed description pull request is completed explicitly showing how step 3 and 4 where completed
+      - Detailed description pull request is completed explicitly showing how step 3 and 4 were completed
    5. Approval + Merge
       - At least 2 others have reviewed and approved you're request
 
