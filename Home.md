@@ -28,7 +28,7 @@ Welcome to the PygmyHippo wiki!
    -  Tools Used
 - Part 4
 
-## Protocol for work:
+## How to do work:
    1. Issue is created and added to the project board with an assignee
    2. Branch is created off issue on the project board
       - Issue is move to the ``In Progress`` column in the project board
@@ -52,7 +52,7 @@ Welcome to the PygmyHippo wiki!
       - Ensure all comments on PR are reviewed and addressed
       - At least 2 others have reviewed and approved you're request
 
-## Protocol for PR approval and merging:
+## How to PR approve and merge:
    1. Review if work is completed: 
       - Issue is addressed
       - Unit tests are created and verbose testing is completed
