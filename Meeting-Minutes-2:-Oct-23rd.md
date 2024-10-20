@@ -22,6 +22,7 @@ Current minutes: Kori-> Next minutes: Jen
 - Sprint Planning:
    - What are we changing in this sprint? (work on ideas from what we can do better)
    - Which 2 user stories are you working on this next sprint?
+- Book a room for next week's meeting (Next chair: Jen)
 - Round Table
 
 ### Topics Covered
