@@ -4,6 +4,7 @@ Welcome to the PygmyHippo wiki!
 
 ## Meeting Minutes
 - [Meeting Minutes 1](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Meeting-Minutes-1:-Oct-18th)
+- [Meeting Minutes 2](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Meeting-Minutes-2:-Oct-23rd)
 
 ## Sprint Planning
 - [Part 3: Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Sprint-Planning-and-Reviews)
