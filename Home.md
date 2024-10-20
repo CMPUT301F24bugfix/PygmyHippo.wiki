@@ -28,7 +28,7 @@ Welcome to the PygmyHippo wiki!
    - [Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Sprint-Planning-and-Reviews)
    - Demonstration
    -  Tools Used
-- Part 4
+- [Part 4](https://ualberta-cmput301.github.io/projects/project_part4.html)
 
 ## How to do work:
    1. Issue is created and added to the project board with an assignee
