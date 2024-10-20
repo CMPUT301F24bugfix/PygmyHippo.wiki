@@ -3,6 +3,7 @@ Welcome to the PygmyHippo wiki!
 [Project Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)
 
 ## Meeting Minutes
+[Meeting template](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Meetings-Overview)
 - [Meeting Minutes 1: Oct 18th](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Meeting-Minutes-1:-Oct-18th)
 - [Meeting Minutes 2: Oct 23rd](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Meeting-Minutes-2:-Oct-23rd)
 
