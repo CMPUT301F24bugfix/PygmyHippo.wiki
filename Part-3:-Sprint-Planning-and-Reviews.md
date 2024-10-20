@@ -6,6 +6,6 @@ Maintain a record of what user stories are planned for each weekly sprint at its
    - Griffin: Database, US 02.02.03, US 02.03.01
    - Kori: US 02.06.01, US 02.06.02
    - Avreet: US 01.04.01, US 01.04.01
-   - Katharine: 
+   - Katharine: US 01.01.01, US 01.01.02
    - Jennifer: 
    - James: Database,  US 03.04.01, US 03.05.01
