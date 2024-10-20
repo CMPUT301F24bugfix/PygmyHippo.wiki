@@ -10,6 +10,7 @@ Contains all the file names used as we work on our parts
 **Files for ViewEntrantsActivity:**
 1. o_view_entrants.xml [o_entrant_listview]
 2. o_view_entrants_content.xml [o_entrant_image_view, o_entrant_name_view, o_entrant_phone_view, o_entrant_email_view, o_entrant_location_txt_view, o_entrant_status_txt_view]
+3. oEntrantArrayAdapter
 
 ## **Entrant**
 
