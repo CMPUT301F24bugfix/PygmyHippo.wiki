@@ -19,8 +19,8 @@ Meetings chair roles:
   - Ensure that the meeting documentation is laid out
 
 Meeting minutes roles:
-- Note down discussion topics
-- If sprint meeting recorded notes on sprint plan 
+- Record topics discussed and outcomes of meetings
+- Update sprint planning accordingly
 
 ### General meeting overview:
 1. Team members are called to present:_"What did you do last week?"_, _"What are you doing this week?"_, _"Issues you've encountered?"_.
