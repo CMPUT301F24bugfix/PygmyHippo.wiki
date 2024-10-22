@@ -1,14 +1,20 @@
 # Event Page
-### EventPageModel
+### Event
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Keeps poster, qr-code hashcode, event description, waitlist max size, organizer-ID, location|<a href="#EventPageController">EventPageController</a>|
 |Keeps entrants with their user-ID, status (signed-up/invited/etc.), and location||
 
+### Entrant
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Stores status of entrant for event|<a href="#Event">Event</a>|
+|Stores basic information about he entrant to reference and account|
+
 ### EventPageController
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Sends notification to entrants: selected/canceled/waitlisted/etc. (Organizer)|<a href="#EventPageModel">EventPageModel</a>|
+|Sends notification to entrants: selected/canceled/waitlisted/etc. (Organizer)|<a href="#Event">Event</a>|
 |Add/remove/update entrants (Organizer)|<a href="#DBHandler">DBHandler</a>|
 |Runs lottery: initial draw/replacement/etc. (Organizer)||
 |Accept or decline invitation (User)||
@@ -19,7 +25,7 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays poster, event name, description, date, time, location, qr-code|<a href="#EventPageController">EventPageController</a>|
-|Button for accessing organizer's facility profile|<a href="#EventPageModel">EventPageModel</a>|
+|Button for accessing organizer's facility profile|<a href="#Event">Event</a>|
 |Displays relevant event actions for current permissions||
 
 ### EventPageEditView
@@ -42,10 +48,26 @@
 |Queries for events associated with user-ID|<a href="#MyEventsPageModel">MyEventsPageModel</a>|
 |Updates statuses|<a href="#DBHandler">DBHandler</a>|
 
-### MyEventsPageView
+### MyEventsFragment (User)
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Shows list of events invited/signed-up/waitlisted|<a href="#MyEventsPageController">MyEventsPageController</a>|
+||<a href="#MyEventsPageModel">MyEventsPageModel</a>|
+
+### QRFragment
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Allows the user to search an event based on a qr code||
+
+### PostEvent
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Allows the organiser to post an event||
+
+### MyEventsFragment (Organiser)
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Shows list of events associated with organiser|<a href="#MyEventsPageController">MyEventsPageController</a>|
 ||<a href="#MyEventsPageModel">MyEventsPageModel</a>|
 
 # All Page
@@ -88,7 +110,7 @@
 ||<a href="#FaciltyPageModel">FaciltyPageModel</a>|
 
 # Accounts and Permissions
-### AccountPageModel
+### Account
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Stores profile information (Name, Pronouns, Email, Phone number, picture)|<a href="#AccountPageController">AccountPageController</a>|
@@ -103,7 +125,13 @@
 |Updates Account information in the database||
 
 
-### AccountPageView 
+### ProfileFragment (User)
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Displays profile information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
+||<a href="#AccountPageModel">AccountPageModel</a>|
+
+### ProfileFragment (Organiser)
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays profile information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
