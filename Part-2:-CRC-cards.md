@@ -73,8 +73,8 @@
 ### MainAcitivity
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Connects to permission changes done in the profile fragment|<a href="#ProfileFragment(User)">ProfileFragment (User)</a>|
-||<a href="#ProfileFragment(Organiser)">ProfileFragment (Organiser)</a>||
+|Connects to permission changes done in the profile fragment|<a href="#ProfileFragment-User">ProfileFragment (User)</a>|
+||<a href="#ProfileFragment-Organiser">ProfileFragment (Organiser)</a>||
 
 ### AllPageModel
 |Responsibilities|Collaborators|
