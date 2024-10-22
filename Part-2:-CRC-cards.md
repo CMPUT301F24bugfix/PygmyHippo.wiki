@@ -51,8 +51,12 @@
 ### MyEventsFragment (User)
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Shows list of events invited/signed-up/waitlisted|<a href="#MyEventsPageController">MyEventsPageController</a>|
-||<a href="#MyEventsPageModel">MyEventsPageModel</a>|
+|Shows list of events invited/signed-up/waitlisted|
+
+### MyEventsFragment (Organiser)
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Shows list of events associated with organiser|
 
 ### QRFragment
 |Responsibilities|Collaborators|
@@ -64,13 +68,14 @@
 |:---|:---:|
 |Allows the organiser to post an event||
 
-### MyEventsFragment (Organiser)
+# All Page
+
+### MainAcitivity
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Shows list of events associated with organiser|<a href="#MyEventsPageController">MyEventsPageController</a>|
-||<a href="#MyEventsPageModel">MyEventsPageModel</a>|
+|Connects to permission changes done in the profile fragment|<a href="#ProfileFragment(User)">ProfileFragment (User)</a>|
+||<a href="#ProfileFragment(Organiser)">ProfileFragment (Organiser)</a>||
 
-# All Page
 ### AllPageModel
 |Responsibilities|Collaborators|
 |:---|:---:|
