@@ -19,6 +19,7 @@ Current minutes: Kori-> Next minutes: Jen
 - Sprint retrospective:
    - What do we think we did well this sprint?
    - What do we think we can do better next sprint?
+- moving forward plan for pp3? 2 user stories a sprint?
 - Sprint Planning:
    - What are we changing in this sprint? (work on ideas from what we can do better)
    - Which 2 user stories are you working on this next sprint?
