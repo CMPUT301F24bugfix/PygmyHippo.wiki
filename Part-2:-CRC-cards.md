@@ -63,7 +63,7 @@
 |:---|:---:|
 |Allows the user to search an event based on a qr code||
 
-### PostEvent
+### PostEventFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Allows the organizer to post an event|<a href="#Event">Event</a>|
