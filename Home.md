@@ -65,7 +65,7 @@ Welcome to the PygmyHippo wiki!
       - Clear code, comments, documentation, and no logical bugs in the code
       - Acceptance criteria are added to the issue in the project board
       - Updated in the storyboard
-      - Updated in the CRC cards
+      - Updated in the [CRC cards](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-2:-CRC-cards)
       - Updated in [UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
    2. PR is approved
       - If 2 or more approvals are complete PR can be merged
