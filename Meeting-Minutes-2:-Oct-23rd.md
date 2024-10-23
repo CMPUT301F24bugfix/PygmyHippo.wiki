@@ -15,6 +15,7 @@ Current minutes: Kori-> Next minutes: Jen
 - Project part 3 (Nov 1st) -> moved to Nov.8th
 
 ### Topics
+- Alex's review
 - What did everyone do?
 - Sprint retrospective:
    - What do we think we did well this sprint?
