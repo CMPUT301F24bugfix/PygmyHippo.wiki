@@ -55,18 +55,18 @@ Griffin: Thoughts on the database, firebase storing files
 
 
 - Ideas for structuring work discussed
-      - Issue is addressed
-      - Unit tests are created and verbose testing is completed
-      - Junit UI tests are created and verbose testing is completed
-      - Known issues are documented
-      - Future TODOs are documented
-      - Coding style guides are followed for comments, and class and function headers
-      - Clear code, comments, documentation, and no logical bugs in the code
-      - Acceptance criteria are added to the issue in the project board
-      - Updated in the storyboard
-      - Updated in the CRC cards
-      - Updated in [UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
-      - If 2 or more approvals are complete PR can be merged
+   - Issue is addressed
+   - Unit tests are created and verbose testing is completed
+   - Junit UI tests are created and verbose testing is completed
+   - Known issues are documented
+   - Future TODOs are documented
+   - Coding style guides are followed for comments, and class and function headers
+   - Clear code, comments, documentation, and no logical bugs in the code
+   - Acceptance criteria are added to the issue in the project board
+   - Updated in the storyboard
+   - Updated in the CRC cards
+   - Updated in [UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
+   - If 2 or more approvals are complete PR can be merged
 
 
 
