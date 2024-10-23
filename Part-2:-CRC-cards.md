@@ -66,7 +66,7 @@
 ### PostEvent
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Allows the organiser to post an event||
+|Allows the organizer to post an event|<a href="#Event">Event</a>|
 
 # All Page
 
