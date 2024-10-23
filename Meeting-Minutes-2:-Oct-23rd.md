@@ -3,12 +3,12 @@ Current chair: Griffin-> Next Chair: Kori
 Current minutes: Kori-> Next minutes: Jen
 
 ### Attendance
-- [ ] Jen
-- [ ] James
-- [ ] Kori
-- [ ] Katharine
-- [ ] Avreet
-- [ ] Griffin
+- [x] Jen
+- [x] James
+- [x] Kori
+- [x] Katharine
+- [x] Avreet
+- [x] Griffin
 
 ### Upcoming deadlines
 - Sprint 2 (Oct 30th)
