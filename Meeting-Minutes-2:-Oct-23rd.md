@@ -12,7 +12,7 @@ Current minutes: Kori-> Next minutes: Jen
 
 ### Upcoming deadlines
 - Sprint 2 (Oct 30th)
-- Project part 3 (Nov 1st)
+- Project part 3 (Nov 1st) -> moved to Nov.8th
 
 ### Topics
 - What did everyone do?
