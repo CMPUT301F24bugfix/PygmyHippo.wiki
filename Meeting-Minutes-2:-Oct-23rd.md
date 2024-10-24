@@ -53,7 +53,7 @@ Current minutes: Kori-> Next minutes: Jen
 - Do 2 more user stories done next sprint. (should get 2 done every week to be done for project part 4) Next sprint can be one user story and other functionalities (that aren’t user stories).
 
 **Sprint Planning:**
-- Griffin: US 02.04.02, US 02.04.0
+- Griffin: US 02.01.01 and US 02.04.01
 - Kori: 02.02.01, 02.06.01, 02.06.02, 02.06.03 (get list queries working for entrant viewing)
 - James: Database and maybe user stories
 - Avreet: Notifications and maybe a user story
