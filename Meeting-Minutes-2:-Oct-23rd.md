@@ -55,7 +55,7 @@ Current minutes: Kori-> Next minutes: Jen
 **Sprint Planning:**
 - Griffin: US 02.01.01 and US 02.04.01
 - Kori: 02.02.01, 02.06.01, 02.06.02, 02.06.03 (get list queries working for entrant viewing)
-- James: Database and maybe user stories
+- James: DB connection and US 03.01.01 and US 03.02.01
 - Avreet: Notifications and maybe a user story
 - Katherine: Waitlist stuff (US 01.08.01)
 - Jennifer: All the user stuff
