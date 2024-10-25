@@ -177,6 +177,18 @@
 |Remove any images|
 |Remove facilites|
 
+# Viewing Entrants
+### ViewEntrantsFragment
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Holds the list of entrants for the selected event|<a href="#EntrantArrayAdapter">EntrantArrayAdapter</a>|
+|Deals with filtering entrants based on status||
+
+### EntrantArrayAdapter
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Takes an Entrant's attributes and specifies them in the list layout|<a href="#ViewEntrantsFragment">ViewEntrantsFragment</a>|
+
 # Database
 
 ### DBConnector
