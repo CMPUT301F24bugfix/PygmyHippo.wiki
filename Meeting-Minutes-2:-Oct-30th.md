@@ -1,4 +1,4 @@
-TITLE: Meeting Minutes #number: date(in format Oct. 10th)
+# Meeting Minutes 3: Oct. 30th
 
 Current chair: Kori -> Next Chair: Jen
 
