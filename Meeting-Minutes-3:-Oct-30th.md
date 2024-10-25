@@ -1,5 +1,3 @@
-# Meeting Minutes 3: Oct. 30th
-
 Current chair: Kori -> Next Chair: Jen
 
 Current minutes: Jen -> Next minutes: Avreet
