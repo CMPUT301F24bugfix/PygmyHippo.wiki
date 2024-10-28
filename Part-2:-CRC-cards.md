@@ -140,12 +140,14 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays profile information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
+|Displays facility information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
 ||<a href="#AccountPageModel">AccountPageModel</a>|
 
 ### AccountPageEditView 
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays allows editing of the profile information|<a href="#AccountPageController">AccountPageController</a>|
+|Allow user or organiser to upload or delete image|<a href="#AccountPageController">AccountPageController</a>|
 ||<a href="#AccountPageModel">AccountPageModel</a>|
 
 
