@@ -20,6 +20,14 @@ Goal: Complete 2 user stories
 - Kori: Made viewing entrants layout and starting on function
 - Jennifer: Navigation bar and user profile page. Working on edit button. Started on image connectivity. Found API’s that generate random avatars
 
+**Sprint retrospective:**
+- Griffin: Some were active in the discord so good communication. Should improve structure of PR (should be working and tested, see pr procedure for documentation style). More meaningful names for navigation.
+- James: naming of id’s conventions not very useful. Should drop suffixes and go with something more intuitive. (team agreed to use o, e, and a, as the only acronym)
+- Avreet: Too many conversations, gets lost. Suggests only discussing after day (Team agrees that we still need communication. Make more channels for documentation, more organization)
+- Kori: Communication is good, pr documentation is good. Can make different channels in discord
+- Katherine: More people should be doing more PR reviews. Important that more people knows what’s going on, everyone should at least look over a little. If there are separate concerns per branch, should separate it into separate PR’s and branches so people can review easily. Specific PR name. Everyone had good ideas (as for what went well)
+- Jennifer: Was slow with merging at first, good that it picked up. Everyone’s putting effort into it which is also good.
+
 # Sprint 2: Oct 23rd - Oct 30rd
 
 Goal: Finish up incomplete from last sprint + 1 or 2 new user stories.
