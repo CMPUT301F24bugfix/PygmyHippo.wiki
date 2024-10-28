@@ -2,6 +2,8 @@ Maintain a record of what user stories are planned for each weekly sprint at its
 
 # Sprint 1: Oct 18th - Oct 23rd
 
+Goal: Complete 2 user stories
+
 ## Planning meeting: Oct 18th
    - Griffin: Database, US 02.02.03, US 02.03.01
    - Kori: US 02.06.01, US 02.06.02
@@ -19,6 +21,8 @@ Maintain a record of what user stories are planned for each weekly sprint at its
 - Jennifer: Navigation bar and user profile page. Working on edit button. Started on image connectivity. Found API’s that generate random avatars
 
 # Sprint 2: Oct 23rd - Oct 30rd
+
+Goal: Finish up incomplete from last sprint + 1 or 2 new user stories.
 
 ## Planning meeting: Oct 23rd
    - Griffin: US 02.01.01, US 02.04.01
