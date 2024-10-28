@@ -13,9 +13,9 @@ Maintain a record of what user stories are planned for each weekly sprint at its
 # Sprint 2: Oct 23rd - Oct 30rd
 
 ## Planning meeting: Oct 23rd
-   - Griffin: US 02.01.01 and US 02.04.01
+   - Griffin: US 02.01.01, US 02.04.01
    - Kori: US 02.06.01, US 02.06.02, US 02.06.03, US 02.02.01
    - Avreet: US 01.04.01, US 01.04.01
-   - Katharine: US 01.08.01
+   - Katharine: US 01.01.01, US 01.01.02, US 01.08.01
    - Jennifer: US 01.02.01,  US 01.02.02
    - James: DB connection and US 03.01.01 and US 03.02.01
