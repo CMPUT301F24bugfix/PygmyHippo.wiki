@@ -17,5 +17,5 @@ Maintain a record of what user stories are planned for each weekly sprint at its
    - Kori: US 02.06.01, US 02.06.02, US 02.06.03, US 02.02.01
    - Avreet: US 01.04.01, US 01.04.01
    - Katharine: US 01.01.01, US 01.01.02, US 01.08.01
-   - Jennifer: US 01.02.01,  US 01.02.02
+   - Jennifer: US 1.03.03, US 1.02.01, US 1.02.02, US 1.03.01
    - James: DB connection and US 03.01.01 and US 03.02.01
