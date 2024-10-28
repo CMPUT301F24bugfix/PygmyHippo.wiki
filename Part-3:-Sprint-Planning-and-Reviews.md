@@ -14,7 +14,7 @@ Maintain a record of what user stories are planned for each weekly sprint at its
 - James: Worked on admin viewing stuff. No PR yet but layout done. Needs comments and then done. 
 - Avreet: Worked on notifications and toast notification
 - Katherine: Layout for joining a single event for the user. Made a pull request for clicking button that turns into checkmark (not tested)
-- Griffin: Submitted PR for user stories: US 02.02.03, US 02.03.01. Todo: Add database connection.
+- Griffin: Completed user stories: US 02.02.03, US 02.03.01. Todo: Add database connection to the post event fragment.
 - Kori: Made viewing entrants layout and starting on function
 - Jennifer: Navigation bar and user profile page. Working on edit button. Started on image connectivity. Found API’s that generate random avatars
 
