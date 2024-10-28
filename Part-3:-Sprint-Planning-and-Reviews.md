@@ -10,6 +10,14 @@ Maintain a record of what user stories are planned for each weekly sprint at its
    - Jennifer: US 01.02.01,  US 01.02.02
    - James: Database,  US 03.04.01, US 03.05.01
 
+**What did everyone accomplish?**
+- James: Worked on admin viewing stuff. No PR yet but layout done. Needs comments and then done. 
+- Avreet: Worked on notifications and toast notification
+- Katherine: Layout for joining a single event for the user. Made a pull request for clicking button that turns into checkmark (not tested)
+- Griffin: Submitted PR for 2 user stories. Made create event for organizer
+- Kori: Made viewing entrants layout and starting on function
+- Jennifer: Navigation bar and user profile page. Working on edit button. Started on image connectivity. Found API’s that generate random avatars
+
 # Sprint 2: Oct 23rd - Oct 30rd
 
 ## Planning meeting: Oct 23rd
