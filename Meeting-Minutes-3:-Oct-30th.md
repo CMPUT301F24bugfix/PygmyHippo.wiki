@@ -15,6 +15,7 @@ Current minutes: Jen -> Next minutes: Avreet
 
 ### Topics
 - Should actually address Alex's issues on the storyboard (the layout diagram with comments and user story connections)
+- Falling behind on user stories (Griffin)
 - Round Table
 
 ### Topics Covered
