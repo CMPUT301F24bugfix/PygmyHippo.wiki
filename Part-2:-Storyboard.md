@@ -102,3 +102,5 @@ US 03.06.01 As an administrator, I want to be able to browse images.
 
 US 03.07.01 As an administrator I want to remove facilities that violate app policy
 
+## [Diagram of Major Layouts](https://github.com/user-attachments/assets/8b3442ac-31e3-40e6-bda1-c129d1f76a20)
+![Diagram of layouts](https://github.com/user-attachments/assets/8b3442ac-31e3-40e6-bda1-c129d1f76a20)
