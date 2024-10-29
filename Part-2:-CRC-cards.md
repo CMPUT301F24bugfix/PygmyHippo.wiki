@@ -34,6 +34,13 @@
 |Edit fields for poster, event name, description, date, time, location|<a href="#EventPageController">EventPageController</a>|
 ||<a href="#EventPageModel">EventPageModel</a>|
 
+### EventFragment
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Show event information (name, facility, location, time, description, cost, picture, and status)||
+|Updates event list with new user|<a href="#MyEventsFragment (User)">MyEventsFragment (User)</a>|
+|Button for accessing organizer's facility profile|<a href="#FaciltyPageView">FaciltyPageView</a>|
+
 # My Events Page
 ### MyEventsPageModel
 |Responsibilities|Collaborators|
@@ -61,7 +68,7 @@
 ### QRFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Allows the user to search an event based on a qr code||
+|Allows the user to search an event based on a QR code|<a href="#EventFragment">EventFragment</a>||
 
 ### PostEventFragment
 |Responsibilities|Collaborators|
