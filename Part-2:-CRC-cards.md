@@ -83,22 +83,27 @@
 |Connects to permission changes done in the profile fragment|<a href="#ProfileFragment-User">ProfileFragment (User)</a>|
 ||<a href="#ProfileFragment-Organiser">ProfileFragment (Organiser)</a>||
 
-### AllPageModel
+### AllUsersAdapter
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Keeps all users/events/images in database|<a href="#AllPageController">AllPageController</a>|
+|Displays user list items.||
+|Navigates to user's profile page after click.||
 
-### AllPageController
+### AllEventsAdapter
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Queries/updates databases for users/events/images|<a href="#DBHandler">DBHandler</a>|
-|Remove specific user/event/image|<a href="#AllPageModel">AllPageModel</a>|
+|Displays event list items.||
+|Navigates to event's page after click.||
 
-### AllPageView
+### AllUsersFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Displays users/events/images in a list format|<a href="#AllPageController">AllPageController</a>|
-|Has options for deleting individual images/events/users/hash data|<a href="#AllPageModel">AllPageModel</a>|
+|Displays all users in a list.|<a href="#AllUsersAdapter">AllUsersAdapter</a>|
+
+### AllEventsFragment
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Displays all events in a list.|<a href="#AllEventsAdapter">AllEventsAdapter</a>|
 
 # Facilities
 
