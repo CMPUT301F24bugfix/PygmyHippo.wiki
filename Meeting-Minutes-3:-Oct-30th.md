@@ -3,12 +3,12 @@ Current chair: Kori -> Next Chair: Jen
 Current minutes: Jen -> Next minutes: Avreet
 
 ### Attendance
-- [ ] Jen
-- [ ] James
-- [ ] Kori
-- [ ] Katharine
-- [ ] Avreet
-- [ ] Griffin
+- [x] Jen
+- [x] James
+- [x] Kori
+- [x] Katharine
+- [x] Avreet
+- [x] Griffin
 
 ### Upcoming deadlines
 - Project 3 due on Nov 8 **(WHICH IS NEXT WEEK)**
