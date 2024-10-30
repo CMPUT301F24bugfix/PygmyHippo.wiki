@@ -28,5 +28,6 @@ Current minutes: Jen -> Next minutes: Avreet
    - Which 2 user stories are you working on this next sprint?
 - Decide location for next meeting (Next chair: Jen)
 - Round Table
+   - What is consensus on Entrant design?
 
 ### Topics Covered
