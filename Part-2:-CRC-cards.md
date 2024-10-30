@@ -65,6 +65,11 @@
 |:---|:---:|
 |Shows list of events associated with organiser|
 
+### EventQRViewerFragment
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Allows the organiser to display a qr code for an event<a href="#PostEventFragment">PostEventFragment</a>||
+
 ### QRFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
