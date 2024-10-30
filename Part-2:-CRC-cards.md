@@ -191,7 +191,8 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Holds the list of entrants for the selected event|<a href="#EntrantArrayAdapter">EntrantArrayAdapter</a>|
-|Deals with filtering entrants based on status|<a href="#Entrant">Entrant</a>|
+|Deals with filtering entrants based on status (from database)|<a href="#Entrant">Entrant</a>|
+||<a href="#DBConnector">DBConnector</a>|
 
 ### EntrantArrayAdapter
 |Responsibilities|Collaborators|
