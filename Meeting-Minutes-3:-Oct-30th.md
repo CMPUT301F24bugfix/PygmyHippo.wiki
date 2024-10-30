@@ -11,7 +11,7 @@ Current minutes: Jen -> Next minutes: Avreet
 - [ ] Griffin
 
 ### Upcoming deadlines
-- Project 3 due on Nov 8
+- Project 3 due on Nov 8 **WHICH IS NEXT WEEK**
 
 ### Topics
 - Should actually address Alex's issues on the storyboard (the layout diagram with comments and user story connections)
