@@ -15,7 +15,18 @@ Current minutes: Jen -> Next minutes: Avreet
 
 ### Topics
 - Should actually address Alex's issues on the storyboard (the layout diagram with comments and user story connections)
-- Falling behind on user stories, add your user stories to the milestone page (Griffin)
+- **_Falling behind on user stories, add your user stories to the milestone page (Griffin)_**
+   - Everyone should have done 4 user stories by now
+   - Discuss what goal should be and how to catch up in a fair way
+- What did everyone do (quick)?
+- Sprint retrospective (quick):
+   - What do we think we did well this sprint?
+   - What do we think we can do better next sprint?
+- moving forward we need to actually meet our goals
+- Sprint Planning:
+   - What are we changing in this sprint? (work on ideas from what we can do better)
+   - Which 2 user stories are you working on this next sprint?
+- Decide location for next meeting (Next chair: Jen)
 - Round Table
 
 ### Topics Covered
