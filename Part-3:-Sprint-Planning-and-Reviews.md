@@ -39,3 +39,31 @@ Goal: Finish up incomplete from last sprint + 1 or 2 new user stories.
    - Katharine: US 01.01.01, US 01.01.02, US 01.08.01
    - Jennifer: US 1.03.03, US 1.02.01, US 1.02.02, US 1.03.01
    - James: DB connection and US 03.01.01 and US 03.02.01
+
+**What did everyone accomplish?**
+- James: DB connection (pretty much) and US 03.01.01 and US 03.02.01
+- Avreet: Nothing
+- Katherine: 01.01.01 and 01.01.02
+- Griffin: 02.04.01, 02.03.01, 02.02.03, and 02.01.01 (basically)
+- Kori: US 02.06.01, US 02.06.02, US 02.06.03, US 02.02.01
+- Jennifer: 01.03.03, 01.02.02, 01.03.01
+
+**Sprint retrospective:**
+- Griffin: organizing classes better, some people did a good amount, and others did not. get something done for this week, make sure to communicate and work on something.
+- James: consider loosening pr submission requirements
+- Avreet: No comment
+- Kori: We got a lot of work done, we are updating things that we should be. Work on saying what we’re going to be doing. Work on PR reviewing.  Work on DB connectivity, think about next user stories to work on.
+- Katherine: everyone is doing more PR reviews, post more requests in the channel on discord
+- Jennifer: Work on communication and writing tests.
+
+# Sprint 3: Oct 30th - Nov 6th
+
+Goal: Finish up incomplete from last sprint + 1 or 2 new user stories.
+
+## Planning meeting: Oct 23rd
+   - Griffin:
+   - Kori: 02.05.02, 02.06.04, checking story board and making sure it's good
+   - Avreet:
+   - Katharine: 
+   - Jennifer:
+   - James: Navigation
