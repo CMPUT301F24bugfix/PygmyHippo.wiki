@@ -31,3 +31,27 @@ Current minutes: Jen -> Next minutes: Avreet
    - What is consensus on Entrant design?
 
 ### Topics Covered
+
+Chair: we need to catch up on user stories, only at about 53%. Work on writing tests, adding user stories to storyboard. Keep layout document up to date.
+Griffin: uploading a picture to an event, navigate to QR code
+Katherine: got pr for joining a specific waitlist done, navigating to qr code to get event. Enabling geolocation
+James: Finishing two user stories, device login
+Griffin: update milestones
+Avreet: don’t work on things this week, 
+Kori: work on 2 user stories by next week, worked on viewing entrance list
+Jennifer: working on user registration
+Kori: maybe submitting work sooner
+
+What we need to work on:
+
+Griffin organizing classes better, some people did a good amount, and others did not.
+Kori & Griffin: get something done for this week, make sure to communicate and work on something.
+Katherine: Pros: everyone is doing more PR reviews, post more requests in the channel on discord
+All: communication on project more. To Avreet work on previous user stories
+James: consider loosening pr submission requirements
+Avreet: no comments
+Kori: We got a lot of work done, we are updating things that we should be. Work on saying what we’re going to be doing. Work on PR reviewing.  Work on DB connectivity, think about next user stories to work on.
+Jennifer: Work on communication and writing tests.
+Griffin: assign user stories and one other thing
+James: Database design and using DB handlers
+
