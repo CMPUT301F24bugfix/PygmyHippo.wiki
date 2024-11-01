@@ -80,6 +80,11 @@
 |:---|:---:|
 |Allows the organizer to post an event|<a href="#Event">Event</a>|
 
+### PostEventDB
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Adds new events created by an organiser to Database||
+
 # All Page
 
 ### MainAcitivity
@@ -218,11 +223,6 @@
 ||<a href="#Entrant">Entrant</a>|
 
 # Database
-
-### DBConnector
-|Responsibilities|Collaborators|
-|:---|:---:|
-|Connects to the Firestore database||
 
 ### DBHandler
 |Responsibilities|Collaborators|
