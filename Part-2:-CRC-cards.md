@@ -160,6 +160,13 @@
 |Displays facility information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
 ||<a href="#AccountPageModel">AccountPageModel</a>|
 
+### NewUserFragment (User)
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Displays an empty form so a new user can register |<a href="#AccountPageController">AccountPageController</a>|
+|Allow user to upload an image|<a href="#AccountPageController">AccountPageController</a>|
+||<a href="#AccountPageModel">AccountPageModel</a>|
+
 ### AccountPageEditView 
 |Responsibilities|Collaborators|
 |:---|:---:|
