@@ -62,7 +62,7 @@ Goal: Finish up final user stories to meet halfway goal (FINNISH 22)
 
 ## Planning meeting: Oct 23rd
    - Griffin: US 02.01.02, review and adding database to previous stories
-   - Kori: 02.05.02, 02.06.04, checking story board and making sure it's good
+   - Kori: 02.05.02, (maybe if I finish in time: 02.06.04), checking story board and making sure it's good
    - Avreet:
    - Katharine: 
    - Jennifer:
