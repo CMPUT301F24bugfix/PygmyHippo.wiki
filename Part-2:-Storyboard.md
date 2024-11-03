@@ -1,106 +1,13 @@
-## [User Preface](https://github.com/user-attachments/assets/2ca4a649-85ed-4088-8783-269bc224f47c)
-![User (1)](https://github.com/user-attachments/assets/2ca4a649-85ed-4088-8783-269bc224f47c)
+## [User Preface](https://github.com/user-attachments/assets/688aed98-ee68-442b-94a2-3fda4049238a)
+![User](https://github.com/user-attachments/assets/688aed98-ee68-442b-94a2-3fda4049238a)
 
+## [Organiser Preface](https://github.com/user-attachments/assets/00d9ca50-5acc-4ae7-b9e3-dfbc6fad9a0d)
+![Organiser](https://github.com/user-attachments/assets/00d9ca50-5acc-4ae7-b9e3-dfbc6fad9a0d)
 
-### User stories addressed
-
-US 01.01.01 As an entrant, I want to join the waiting list for a specific event.
-
-US 01.01.02 As an entrant, I want to leave the waiting list for a specific event.
-
-US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app.
-
-US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile.
-
-US 01.03.01 As an entrant I want to upload a profile picture for a more personalized experience.
-
-US 01.03.02 As an entrant I want remove profile picture if need be.
-
-US 01.03.03 As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet.
-
-US 01.04.01 As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery).
-
-US 01.04.02 As an entrant I want to receive notification of not chosen on the app (when I "lose" the lottery).
-
-US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admin.
-
-US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up.
-
-US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event.
-
-US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event.
-
-US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code.
-
-US 01.06.02 As an entrant I want to be able to be sign up for an event by scanning the QR code.
-
-US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password.
-
-US 01.08.01 As an entrant, I want to be warned before joining a waiting list that requires geolocation.
-
-## [Organiser Preface](https://github.com/user-attachments/assets/ab29fa8d-9662-4ad7-afd5-f21da5d6cd96)
-![Organiser (2)](https://github.com/user-attachments/assets/ab29fa8d-9662-4ad7-afd5-f21da5d6cd96)
+## [Admin Preface](https://github.com/user-attachments/assets/410e2abb-8003-4c55-ab78-98774eabc033)
+![Admin](https://github.com/user-attachments/assets/410e2abb-8003-4c55-ab78-98774eabc033)
 
 ### User stories addressed
-
-US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
-
-US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database.
-
-US 02.01.03 As an organizer, I want to create and manage my facility profile.
-
-US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list.
-
-US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.
-
-US 02.02.03 As an organizer I want to enable or disable the geolocation requirement for my event.
-
-US 02.03.01 As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list.
-
-US 02.04.01 As an organizer I want to upload an event poster to provide visual information to entrants.
-
-US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants.
-
-US 02.05.01 As an organizer I want to send a notification to chosen entrants to sign up for events.
-
-US 02.05.02 As an organizer I want to set the system to sample a specified number of attendees to register for the event.
-
-US 02.05.03 As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation.
-
-US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply.
-
-US 02.06.02 As an organizer I want to see a list of all the cancelled entrants.
-
-US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event.
-
-US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event.
-
-US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list.
-
-US 02.07.02 As an organizer I want to send notifications to all selected entrants.
-
-US 02.07.03 As an organizer I want to send a notification to all cancelled entrants.
-
-## [Admin Preface](https://github.com/user-attachments/assets/32d58a38-8e81-4c13-8ec0-21a5ec46b583)
-![Admin](https://github.com/user-attachments/assets/32d58a38-8e81-4c13-8ec0-21a5ec46b583)
-
-### User stories addressed
-
-US 03.01.01 As an administrator, I want to be able to remove events.
-
-US 03.02.01 As an administrator, I want to be able to remove profiles.
-
-US 03.03.01 As an administrator, I want to be able to remove images.
-
-US 03.03.02 As an administrator, I want to be able to remove hashed QR code data
-
-US 03.04.01 As an administrator, I want to be able to browse events.
-
-US 03.05.01 As an administrator, I want to be able to browse profiles.
-
-US 03.06.01 As an administrator, I want to be able to browse images.
-
-US 03.07.01 As an administrator I want to remove facilities that violate app policy
 
 ## [Diagram of Major Layouts](https://github.com/user-attachments/assets/8b3442ac-31e3-40e6-bda1-c129d1f76a20)
 ![Diagram of layouts](https://github.com/user-attachments/assets/8b3442ac-31e3-40e6-bda1-c129d1f76a20)
