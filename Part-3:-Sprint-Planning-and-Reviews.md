@@ -61,7 +61,7 @@ Goal: Finish up incomplete from last sprint + 1 or 2 new user stories.
 Goal: Finish up final user stories to meet halfway goal (FINNISH 22)
 
 ## Planning meeting: Oct 23rd
-   - Griffin:
+   - Griffin: US 02.01.02, review and adding database to previous stories
    - Kori: 02.05.02, 02.06.04, checking story board and making sure it's good
    - Avreet:
    - Katharine: 
