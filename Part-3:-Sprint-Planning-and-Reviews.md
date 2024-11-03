@@ -58,7 +58,7 @@ Goal: Finish up incomplete from last sprint + 1 or 2 new user stories.
 
 # Sprint 3: Oct 30th - Nov 6th
 
-Goal: Finish up final user stories to meet halfway goal (FINNISH 22)
+Goal: Finish up final user stories to meet halfway goal (Finish 22)
 
 ## Planning meeting: Oct 23rd
    - Griffin: US 02.01.02, review and adding database to previous stories
