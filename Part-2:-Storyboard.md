@@ -7,5 +7,5 @@
 ## [Admin Preface](https://github.com/user-attachments/assets/410e2abb-8003-4c55-ab78-98774eabc033)
 ![Admin](https://github.com/user-attachments/assets/410e2abb-8003-4c55-ab78-98774eabc033)
 
-## [Diagram of Major Layouts](https://github.com/user-attachments/assets/8b3442ac-31e3-40e6-bda1-c129d1f76a20)
-![Diagram of layouts](https://github.com/user-attachments/assets/8b3442ac-31e3-40e6-bda1-c129d1f76a20)
+## [Diagram of Major Layouts](https://github.com/user-attachments/assets/b8b8c13e-d2ce-4693-b1df-6ff686737dff)
+![Diagram of layouts (1)](https://github.com/user-attachments/assets/b8b8c13e-d2ce-4693-b1df-6ff686737dff)
