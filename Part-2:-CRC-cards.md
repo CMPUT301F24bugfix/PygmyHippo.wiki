@@ -34,11 +34,18 @@
 |Edit fields for poster, event name, description, date, time, location|<a href="#EventPageController">EventPageController</a>|
 ||<a href="#EventPageModel">EventPageModel</a>|
 
-### EventFragment
+### EventFragment (User)
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Show event information (name, facility, location, time, description, cost, picture, and status)||
 |Updates event list with new user|<a href="#MyEventsFragment (User)">MyEventsFragment (User)</a>|
+|Button for accessing organizer's facility profile|<a href="#FaciltyPageView">FaciltyPageView</a>|
+
+### EventFragment (Organizer)
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Show event information (name, facility, location, time, description, cost, picture, status, and leads to entrants)||
+|Draws the lottery|<a href="#MyEventsFragment (Organiser)">MyEventsFragment (Organiser)</a>|
 |Button for accessing organizer's facility profile|<a href="#FaciltyPageView">FaciltyPageView</a>|
 
 # My Events Page
