@@ -137,7 +137,7 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Queries DB for accounts, events, and facilties.||
-|Queries DB for accounts, events, and facilties.||
+|Queries DB for images.||
 
 # Facilities
 
