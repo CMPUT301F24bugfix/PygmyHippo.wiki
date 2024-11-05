@@ -112,6 +112,12 @@
 |Displays event list items.||
 |Navigates to event's page after click.||
 
+### AllImagesAdapter
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Displays image list items.|<a href="#EventFragment">EventFragment </a>|
+|Navigates a relevant page after click.|<a href="#ProfileFragment">ProfileFragment</a>|
+
 ### AllUsersFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
@@ -121,6 +127,17 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays all events in a list.|<a href="#AllEventsAdapter">AllEventsAdapter</a>|
+
+### AllImagesFragment
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Displays all images in a list.|<a href="#AllImagesAdapter">AllImagesAdapter</a>|
+
+### AllImagesDB
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Queries DB for accounts, events, and facilties.||
+|Queries DB for accounts, events, and facilties.||
 
 # Facilities
 
