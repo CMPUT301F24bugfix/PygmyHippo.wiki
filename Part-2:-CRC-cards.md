@@ -48,6 +48,19 @@
 |Draws the lottery|<a href="#MyEventsFragment (Organiser)">MyEventsFragment (Organiser)</a>|
 |Button for accessing organizer's facility profile|<a href="#FaciltyPageView">FaciltyPageView</a>|
 
+### EventFragment (Admin)
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Show event information (name, facility, location, time, description, cost, picture, status, and leads to entrants)|<a href="#FaciltyPageView">FaciltyPageView</a>|
+|Draws the lottery|<a href="#EventDB">EventDB</a>|
+|Button for accessing organizer's facility profile||
+|Button for deleting QR code and Event||
+
+### EventDB
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Delete event or QR code|<a href="#EventFragment ">EventFragment </a>|
+
 # My Events Page
 ### MyEventsPageModel
 |Responsibilities|Collaborators|
