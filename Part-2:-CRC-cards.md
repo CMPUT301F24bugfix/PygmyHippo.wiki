@@ -267,13 +267,19 @@
 |:---|:---:|
 |Holds the list of entrants for the selected event|<a href="#EntrantArrayAdapter">EntrantArrayAdapter</a>|
 |Deals with filtering entrants based on status (from database)|<a href="#Entrant">Entrant</a>|
-||<a href="#DBConnector">DBConnector</a>|
+||<a href="#DBConnector">ViewEntrantDB</a>|
 
 ### EntrantArrayAdapter
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Takes an Entrant's attributes and specifies them in the list layout|<a href="#ViewEntrantsFragment">ViewEntrantsFragment</a>|
 ||<a href="#Entrant">Entrant</a>|
+||<a href="#ViewEntrantDB">ViewEntrantDB</a>|
+
+### ViewEntrantDB
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Querie Event and Account data used to display the list|<a href="#ViewEntrantsFragment">ViewEntrantsFragment</a>|
 
 # Database
 
