@@ -135,22 +135,34 @@
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays all users in a list.|<a href="#AllUsersAdapter">AllUsersAdapter</a>|
+|Navigates to profile pages with admin permissions.|<a href="#AllUsersDB">AllUsersDB</a>|
 
 ### AllEventsFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays all events in a list.|<a href="#AllEventsAdapter">AllEventsAdapter</a>|
+|Navigates to event pages with admin permissions|<a href="#AllEventsDB">AllEventsDB</a>|
 
 ### AllImagesFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays all images in a list.|<a href="#AllImagesAdapter">AllImagesAdapter</a>|
+|Navigates to relevant pages with admin permissions|<a href="#AllImagesDB">AllImagesDB</a>|
 
 ### AllImagesDB
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Queries DB for accounts, events, and facilties.||
-|Queries DB for images.||
+|Queries DB for users, facilities, and events for images.||
+
+### AllEventsDB
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Queries DB for events.||
+
+### AllUsersDB
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Queries DB for users.||
 
 # Facilities
 
@@ -188,12 +200,16 @@
 |Allows user to update profile informations|<a href="#DBHandler">DBHandler</a>|
 |Updates Account information in the database||
 
+### ProfileDB
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Gets user by accountID||
+|Deletes user by accountID||
 
 ### ProfileFragment (User)
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Displays profile information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
-||<a href="#AccountPageModel">AccountPageModel</a>|
+|Displays profile information on the app screen|<a href="#ProfileDB">ProfileDB</a>|
 
 ### ProfileFragment (Organiser)
 |Responsibilities|Collaborators|
