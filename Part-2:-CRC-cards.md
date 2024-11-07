@@ -276,6 +276,15 @@
 ||<a href="#Entrant">Entrant</a>|
 ||<a href="#ViewEntrantDB">ViewEntrantDB</a>|
 
+### ViewSingleEntrantFragment
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Displays a selected entrant's status and attributes|<a href="#ViewEntrantsFragment">ViewEntrantsFragment</a>|
+|Gets display info from corresponding account|<a href="#Entrant">Entrant</a>|
+|Changes status depending on user input|<a href="#ViewEntrantDB">ViewEntrantDB</a>|
+||<a href="#Account">Account</a>|
+||<a href="#Event">Event</a>|
+
 ### ViewEntrantDB
 |Responsibilities|Collaborators|
 |:---|:---:|
