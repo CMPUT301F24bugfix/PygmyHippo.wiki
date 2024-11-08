@@ -84,3 +84,4 @@ Welcome to the PygmyHippo wiki!
 ## Testing:
 - We have unit tests for most data classes
 - We have UI tests for most fragments
+- With as a requirement for our PRs we tried to include testing, this greatly helped us with test coverage
