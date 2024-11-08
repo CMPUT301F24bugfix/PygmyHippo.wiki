@@ -1,5 +1,13 @@
+Some cards haven't been implemented into the project yet. They are still a part of the design we wish to carry out.
+Right now the fragments are like the corresponding controller and view combined, this may or may not change in the future. Thus the model and controller cards will remain here until the group discusses which direction to move forward.
+
+**What got added for half way point:**
+* All of the fragments
+* Databases for those fragments
+* Final design of basic model classes
+
 # Event Page
-Note: Some cards haven't been implemented into the project yet. They are still a part of the design we wish to carry out.
+Some cards haven't been implemented into the project yet. They are still a part of the design we wish to carry out.
 ### Event
 |Responsibilities|Collaborators|
 |:---|:---:|
@@ -36,8 +44,6 @@ Note: Some cards haven't been implemented into the project yet. They are still a
 |Edit fields for poster, event name, description, date, time, location|<a href="#EventPageController">EventPageController</a>|
 ||<a href="#EventPageModel">EventPageModel</a>|
 
-**Note: The fragments right now are like the controller and view combined**
-
 ### EventFragment (User)
 |Responsibilities|Collaborators|
 |:---|:---:|
@@ -57,9 +63,8 @@ Note: Some cards haven't been implemented into the project yet. They are still a
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Show event information (name, facility, location, time, description, cost, picture, status, and leads to entrants)|<a href="#FaciltyPageView">FaciltyPageView</a>|
-|Draws the lottery|<a href="#EventDB">EventDB</a>|
+|Button for deleting QR code and Event|<a href="#EventDB">EventDB</a>|
 |Button for accessing organizer's facility profile||
-|Button for deleting QR code and Event||
 
 ### EventDB
 |Responsibilities|Collaborators|
