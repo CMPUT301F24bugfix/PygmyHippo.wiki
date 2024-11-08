@@ -4,13 +4,14 @@ Note: Some cards haven't been implemented into the project yet. They are still a
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Keeps poster, qr-code hashcode, event description, waitlist max size, organizer-ID, location|<a href="#EventPageController">EventPageController</a>|
-|Keeps entrants with their user-ID, status (signed-up/invited/etc.), and location||
+|Keeps entrants with their user-ID, status (signed-up/invited/etc.), and location|<a href="#Entrant">Entrant</a>|
+|Provides functionality on its list of entrants||
 
 ### Entrant
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Stores status of entrant for event|<a href="#Event">Event</a>|
-|Stores basic information about he entrant to reference and account|
+|Stores basic information about he entrant to reference and account|<a href="#Account">Account</a>|
 
 ### EventPageController
 |Responsibilities|Collaborators|
@@ -35,6 +36,8 @@ Note: Some cards haven't been implemented into the project yet. They are still a
 |Edit fields for poster, event name, description, date, time, location|<a href="#EventPageController">EventPageController</a>|
 ||<a href="#EventPageModel">EventPageModel</a>|
 
+**Note: The fragments right now are like the controller and view combined**
+
 ### EventFragment (User)
 |Responsibilities|Collaborators|
 |:---|:---:|
@@ -50,6 +53,7 @@ Note: Some cards haven't been implemented into the project yet. They are still a
 |Button for accessing organizer's facility profile|<a href="#FaciltyPageView">FaciltyPageView</a>|
 
 ### EventFragment (Admin)
+**Note: In the code these functionalities are combined with EventFragment (User)**
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Show event information (name, facility, location, time, description, cost, picture, status, and leads to entrants)|<a href="#FaciltyPageView">FaciltyPageView</a>|
