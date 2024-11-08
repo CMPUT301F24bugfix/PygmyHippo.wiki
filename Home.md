@@ -20,7 +20,7 @@ Welcome to the PygmyHippo wiki!
    - [Storyboard](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Storyboard)
    - [Object-Oriented Analysis](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/CRC-cards)
 - [Part 3](https://ualberta-cmput301.github.io/projects/project_part3.html)
-   - Addressing Feedback
+   - [Addressing Feedbacks](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Addressing-Feedback)
    - Code Base of Prototype
    - Code Documentation
    - Test Cases
