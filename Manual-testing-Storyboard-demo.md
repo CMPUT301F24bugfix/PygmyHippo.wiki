@@ -1,5 +1,7 @@
 This page provides some video demos on how to navigate the app. It was our manual testing that we did when we were working on it. The current navigation is up to date for project 3 but is likely to change in the future.
 
+Also note all the testing is done on a Pixel 6, as that's the phone dimension we decided to use for developing this app.
+
 ## **Admin Role**
 
 https://github.com/user-attachments/assets/4338653c-8394-40d9-b33e-ff3dd8103a0f
