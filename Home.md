@@ -80,3 +80,7 @@ Welcome to the PygmyHippo wiki!
 - Github
    - Branching and Prs
    - Project board and Milestones for progress tracking
+
+## Testing:
+- We have unit tests for most data classes
+- We have UI tests for most fragments
