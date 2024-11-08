@@ -82,6 +82,7 @@ Welcome to the PygmyHippo wiki!
    - Project board and Milestones for progress tracking
 
 ## Testing:
-- We have unit tests for most data classes
+- We have unit tests all of our model data classes (and some for testing the lottery draw and list filtering)
 - We have UI tests for most fragments
 - With as a requirement for our PRs we tried to include testing, this greatly helped us with test coverage
+- We have recordings of some manual tests
