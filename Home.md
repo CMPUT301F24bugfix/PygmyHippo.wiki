@@ -85,4 +85,4 @@ Welcome to the PygmyHippo wiki!
 - We have unit tests all of our model data classes (and some for testing the lottery draw and list filtering)
 - We have UI tests for most fragments
 - With as a requirement for our PRs we tried to include testing, this greatly helped us with test coverage
-- We have recordings of some manual tests
+- We have recordings of some [manual tests](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Manual-testing-Storyboard-demo)
