@@ -44,7 +44,7 @@ Goal: Finish up incomplete from last sprint + 1 or 2 new user stories.
 - James: DB connection (pretty much) and US 03.01.01 and US 03.02.01
 - Avreet: Nothing
 - Katherine: 01.01.01 and 01.01.02
-- Griffin: 02.04.01, 02.03.01, 02.02.03, and 02.01.01 (basically)
+- Griffin: 02.04.01 and 02.01.01 (basically)
 - Kori: US 02.06.01, US 02.06.02, US 02.06.03, US 02.02.01
 - Jennifer: 01.03.03, 01.02.02, 01.03.01
 
@@ -63,7 +63,43 @@ Goal: Finish up final user stories to meet halfway goal (Finish 22)
 ## Planning meeting: Oct 23rd
    - Griffin: US 02.01.02, review and adding database to previous stories
    - Kori: 02.05.02, (maybe if I finish in time: 02.06.04), checking story board and making sure it's good
-   - Avreet:
-   - Katharine: 
-   - Jennifer:
-   - James: Navigation
+   - Avreet: US 01.04.01, US 01.04.02
+   - Katharine: US 01.06.01, US 01.06.02
+   - Jennifer: Dropped course
+   - James: Navigation, US 03.04.01. US 03.05.01
+
+**What did everyone accomplish?**
+- James: US 03.04.01. US 03.05.01
+- Avreet: Submitted PR for US 01.04.01 and started layout for  US 02.07.02
+- Katherine: US 01.06.01, US 01.06.02 (without DB)
+- Griffin: nothing was very busy
+- Kori: US 02.05.02, US 02.06.04, Added user stories to storyboard
+
+**Sprint retrospective:**
+- Griffin: was busy so doesn't have much to say
+- James: No comment
+- Avreet: No comment
+- Kori: we probably should have been more strict with adding database and testing so we wouldn't be as pressed on that stuff. I think lots of people did good work given the other assignments they had goind on too. Moving forward we should make one of the PR conditions that it's connected to database
+- Katherine: was pretty busy this week so didn't get everything fully completed (connected with database), good job to everyone, espicially james who got the database stuff working 
+
+# Mini Sprint 3.5: Nov 6th - Nov 8th
+
+Goal: Add final touches to project while we can
+
+## No meeting but goals are:
+   - Griffin: adding database to posting an event. reviewing wiki for easy access to deliverables
+   - Kori: plan to go through all the completed without database issues, add unit testing for our basic classes, try to add more UI testing, and make testing for the actual database queries and stuff. 
+   - Avreet: US 02.07.02 and helping with UI testing
+   - Katharine: connecting previous things to database, add testing and documentation, doubling checking uml, crc, figma on the updates
+   - James: Navigation, Database
+
+# Sprint 4: Nov 8th - Nov 13th
+
+Goal: Organize app better in preparation for the final stretch
+
+## Planning meeting: Oct 23rd
+   - Griffin: TBD
+   - Kori: US 02.05.03 and another TBD task
+   - Avreet: TBD
+   - Katharine: 1.05.01 and 01.05.02 maybe
+   - James: TBD
