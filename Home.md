@@ -17,7 +17,7 @@ Welcome to the PygmyHippo wiki!
    - [team.txt](https://github.com/CMPUT301F24bugfix/PygmyHippo/blob/main/doc/team.txt)
 - [Part 2](https://ualberta-cmput301.github.io/projects/project_part2.html)
    - [Product Backlog](https://github.com/orgs/CMPUT301F24bugfix/projects/2)
-   - [Storyboard](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Storyboard)
+   - [Storyboard](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-2-&-3:-Storyboard)
    - [Object-Oriented Analysis](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/CRC-cards)
 - [Part 3](https://ualberta-cmput301.github.io/projects/project_part3.html)
    - [Addressing Feedbacks](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Addressing-Feedback)
@@ -26,7 +26,7 @@ Welcome to the PygmyHippo wiki!
    - Test Cases
    - [Object-Oriented Design](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-UML) 
    - [Product Backlog](https://github.com/CMPUT301F24bugfix/PygmyHippo/milestone/1)
-   - User Interface Mockups and Storyboard Sequences
+   - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-2-&-3:-Storyboard)
    - [Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Sprint-Planning-and-Reviews)
    - Demonstration
    - Tools Used
