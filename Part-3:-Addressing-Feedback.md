@@ -1,0 +1,1 @@
+- [x] [For your story board, please label the diagrams with user stories](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/home)
