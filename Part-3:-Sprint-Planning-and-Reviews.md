@@ -87,7 +87,7 @@ Goal: Finish up final user stories to meet halfway goal (Finish 22)
 Goal: Add final touches to project while we can
 
 ## No meeting but goals are:
-   - [x]Griffin: adding database to posting an event. reviewing wiki for easy access to deliverables
+   - [x] Griffin: adding database to posting an event. reviewing wiki for easy access to deliverables
    - [ ] Kori: plan to go through all the completed without database issues, add unit testing for our basic classes, try to add more UI testing, and make testing for the actual database queries and stuff. (Update: did all except UI and database testing, encountered a bug)
    - [x] Avreet: US 02.07.02 and helping with UI testing (Update: wrote UI tests for profile fragment)
    - [x] Katharine: connecting previous things to database, add testing and documentation, doubling checking uml, crc, figma on the updates
