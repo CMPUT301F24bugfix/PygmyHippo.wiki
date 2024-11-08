@@ -2,6 +2,8 @@ This page provides some video demos on how to navigate the app. It was our manua
 
 Also note all the testing is done on a Pixel 6, as that's the phone dimension we decided to use for developing this app.
 
+The test data we used is from our [database](https://console.firebase.google.com/project/pygmyhippo-b7892/firestore/databases/-default-/data/~2FEvents~2FgvxiU2sVB2mthl0fLreC). Currently used collections are "Events" and "Accounts"
+
 ## **Admin Role**
 
 https://github.com/user-attachments/assets/4338653c-8394-40d9-b33e-ff3dd8103a0f
