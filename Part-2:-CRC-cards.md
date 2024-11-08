@@ -296,5 +296,5 @@ Note: Some cards haven't been implemented into the project yet. The furture plan
 ### DBHandler
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Contains functionality to query the Firestore database with add/remove/update ddocuments|<a href="#DBConnector">DBConnector</a>|
+|Contains functionality to query the Firestore database with add/remove/update ddocuments||
 |Handles notifications for updates in the database||
