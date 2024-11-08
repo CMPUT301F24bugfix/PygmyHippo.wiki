@@ -23,7 +23,7 @@ Welcome to the PygmyHippo wiki!
    - [Addressing Feedbacks](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Addressing-Feedback)
    - [Code Base of Prototype](https://github.com/CMPUT301F24bugfix/PygmyHippo)
    - Code Documentation
-   - Test Cases
+   - [Test Cases](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki#testing)
    - [Object-Oriented Design](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-UML) 
    - [Product Backlog](https://github.com/CMPUT301F24bugfix/PygmyHippo/milestone/1)
    - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-2-&-3:-Storyboard)
