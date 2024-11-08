@@ -1,4 +1,4 @@
-This page provides some video demos on how to navigate the app. It was our manual testing that we did when we were working on it. 
+This page provides some video demos on how to navigate the app. It was our manual testing that we did when we were working on it. The current navigation is up to date for project 3 but is likely to change in the future.
 
 ## **Admin Role**
 
