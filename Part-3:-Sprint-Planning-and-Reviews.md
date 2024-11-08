@@ -97,7 +97,7 @@ Goal: Add final touches to project while we can
 
 Goal: Organize app better in preparation for the final stretch (2 user stories?)
 
-## Planning meeting: Oct 23rd
+## Planning meeting: Nov 8th
    - Griffin: TBD
    - Kori: US 02.05.03 and another TBD task
    - Avreet: TBD
