@@ -25,7 +25,7 @@ Welcome to the PygmyHippo wiki!
    - Code Documentation
    - [Test Cases](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki#testing)
    - [Object-Oriented Design](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-UML) 
-   - [Product Backlog](https://github.com/orgs/CMPUT301F24bugfix/projects/2)
+   - Progress tracking: [Product Backlog](https://github.com/orgs/CMPUT301F24bugfix/projects/2) and [Milestones](https://github.com/CMPUT301F24bugfix/PygmyHippo/milestone/1)
    - [User Interface Mockups](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-2:-CRC-cards) and 
    - [Storyboard Sequences](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-2-&-3:-Storyboard)
    - [Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Sprint-Planning-and-Reviews)
