@@ -71,3 +71,12 @@ Welcome to the PygmyHippo wiki!
       - Updated in [UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
    2. PR is approved
       - If 2 or more approvals are complete PR can be merged
+
+## Tools used:
+- Android Studio IDE
+- Firebase Database
+- Firebase Storage
+- Draw.io (for UML design)
+- Github
+   - Branching and Prs
+   - Project board and Milestones for progress tracking
