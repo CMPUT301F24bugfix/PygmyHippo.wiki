@@ -41,7 +41,7 @@ Goal: Finish up incomplete from last sprint + 1 or 2 new user stories.
    - James: DB connection and US 03.01.01 and US 03.02.01
 
 **What did everyone accomplish?**
-- James: DB connection (pretty much) and US 03.01.01 and US 03.02.01
+- James: DB connection (pretty much) and US 03.01.01 and US 03.02.01, US 01.07.01
 - Avreet: Nothing
 - Katherine: 01.01.01 and 01.01.02
 - Griffin: 02.04.01 and 02.01.01 (basically)
