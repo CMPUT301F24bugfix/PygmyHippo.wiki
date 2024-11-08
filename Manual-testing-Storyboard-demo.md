@@ -1,3 +1,5 @@
+This page provides some video demos on how to navigate the app. It was our manual testing that we did when we were working on it. 
+
 ## **Admin Role**
 
 https://github.com/user-attachments/assets/4338653c-8394-40d9-b33e-ff3dd8103a0f
@@ -7,6 +9,8 @@ https://github.com/user-attachments/assets/e6889da7-1d90-4064-beaf-ce2eb746b2de
 https://github.com/user-attachments/assets/e4ca34dd-bc28-49f4-88d9-98aacbc897b1
 
 https://github.com/user-attachments/assets/c63ca608-dee0-415d-8094-54ed62f4ff69
+
+https://github.com/user-attachments/assets/1302aa9a-12be-4c5e-9cf5-23b8d52a2b83
 
 
 ## **Organiser Role**
