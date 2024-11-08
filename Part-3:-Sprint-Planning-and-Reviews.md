@@ -95,7 +95,7 @@ Goal: Add final touches to project while we can
 
 # Sprint 4: Nov 8th - Nov 13th
 
-Goal: Organize app better in preparation for the final stretch
+Goal: Organize app better in preparation for the final stretch (2 user stories?)
 
 ## Planning meeting: Oct 23rd
    - Griffin: TBD
