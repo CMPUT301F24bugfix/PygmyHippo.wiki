@@ -70,6 +70,7 @@ Right now the fragments are like the corresponding controller and view combined,
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Delete event or QR code|<a href="#EventFragment ">EventFragment </a>|
+||a href="#DBHandler">DBHandler</a>|
 
 # My Events Page
 ### MyEventsPageModel
@@ -113,7 +114,7 @@ Right now the fragments are like the corresponding controller and view combined,
 ### PostEventDB
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Adds new events created by an organiser to Database||
+|Adds new events created by an organiser to Database|a href="#DBHandler">DBHandler</a>|
 
 # All Page
 
@@ -162,17 +163,17 @@ Right now the fragments are like the corresponding controller and view combined,
 ### AllImagesDB
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Queries DB for users, facilities, and events for images.||
+|Queries DB for users, facilities, and events for images.|a href="#DBHandler">DBHandler</a>|
 
 ### AllEventsDB
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Queries DB for events.||
+|Queries DB for events.|a href="#DBHandler">DBHandler</a>|
 
 ### AllUsersDB
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Queries DB for users.||
+|Queries DB for users.|a href="#DBHandler">DBHandler</a>|
 
 # Facilities
 
@@ -213,7 +214,7 @@ Right now the fragments are like the corresponding controller and view combined,
 ### ProfileDB
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Gets user by accountID||
+|Gets user by accountID|a href="#DBHandler">DBHandler</a>|
 |Deletes user by accountID||
 
 ### ProfileFragment (User)
@@ -298,12 +299,12 @@ Right now the fragments are like the corresponding controller and view combined,
 ### ViewEntrantDB
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Querie Event and Account data used to display the list|<a href="#ViewEntrantsFragment">ViewEntrantsFragment</a>|
+|Querie Event and Account data used to display the list|a href="#DBHandler">DBHandler</a>|
 
 # Database
 
 ### DBHandler
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Contains functionality to query the Firestore database with add/remove/update ddocuments||
+|The parent handler that gives all the child handlers the ability to query data||
 |Handles notifications for updates in the database||
