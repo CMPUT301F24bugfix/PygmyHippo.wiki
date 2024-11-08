@@ -7,7 +7,6 @@ Right now the fragments are like the corresponding controller and view combined,
 * Final design of basic model classes
 
 # Event Page
-Some cards haven't been implemented into the project yet. They are still a part of the design we wish to carry out.
 ### Event
 |Responsibilities|Collaborators|
 |:---|:---:|
