@@ -1,5 +1,5 @@
 # Event Page
-Note: Some cards haven't been implemented into the project yet. The furture plan.
+Note: Some cards haven't been implemented into the project yet. They are still a part of the design we wish to carry out.
 ### Event
 |Responsibilities|Collaborators|
 |:---|:---:|
