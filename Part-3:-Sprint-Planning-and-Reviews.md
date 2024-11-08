@@ -16,7 +16,7 @@ Goal: Complete 2 user stories
 - James: Worked on admin viewing stuff. No PR yet but layout done. Needs comments and then done. 
 - Avreet: Worked on notifications and toast notification
 - Katherine: Layout for joining a single event for the user. Made a pull request for clicking button that turns into checkmark (not tested)
-- Griffin: Completed user stories: US 02.02.03, US 02.03.01. Todo: Add database connection to the post event fragment.
+- Griffin: Completed user stories: **US 02.02.03, US 02.03.01.** Todo: Add database connection to the post event fragment.
 - Kori: Made viewing entrants layout and starting on function
 - Jennifer: Navigation bar and user profile page. Working on edit button. Started on image connectivity. Found API’s that generate random avatars
 
@@ -41,12 +41,12 @@ Goal: Finish up incomplete from last sprint + 1 or 2 new user stories.
    - James: DB connection and US 03.01.01 and US 03.02.01
 
 **What did everyone accomplish?**
-- James: DB connection (pretty much) and US 03.01.01 and US 03.02.01, US 01.07.01
+- James: DB connection (pretty much) and **US 03.01.01 and US 03.02.01, US 01.07.01**
 - Avreet: Nothing
-- Katherine: 01.01.01 and 01.01.02
-- Griffin: 02.04.01 and 02.01.01 (basically)
-- Kori: US 02.06.01, US 02.06.02, US 02.06.03, US 02.02.01
-- Jennifer: 01.03.03, 01.02.02, 01.03.01
+- Katherine: **01.01.01 and 01.01.02**
+- Griffin: **02.04.01 and 02.01.01 (basically)**
+- Kori: **US 02.06.01, US 02.06.02, US 02.06.03, US 02.02.01**
+- Jennifer: **01.03.03, 01.02.02, 01.03.01**
 
 **Sprint retrospective:**
 - Griffin: organizing classes better, some people did a good amount, and others did not. get something done for this week, make sure to communicate and work on something.
@@ -69,11 +69,11 @@ Goal: Finish up final user stories to meet halfway goal (Finish 22)
    - James: Navigation, US 03.04.01. US 03.05.01
 
 **What did everyone accomplish?**
-- James: US 03.04.01. US 03.05.01
-- Avreet: Submitted PR for US 01.04.01 and started layout for  US 02.07.02
-- Katherine: US 01.06.01, US 01.06.02 (without DB)
+- James: **US 03.04.01. US 03.05.01**
+- Avreet: Submitted PR for **US 01.04.01** and started layout for  **US 02.07.02**
+- Katherine: **US 01.06.01, US 01.06.02 (without DB)**
 - Griffin: nothing was very busy
-- Kori: US 02.05.02, US 02.06.04, Added user stories to storyboard
+- Kori: **US 02.05.02, US 02.06.04,** Added user stories to storyboard
 
 **Sprint retrospective:**
 - Griffin: was busy so doesn't have much to say
