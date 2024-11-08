@@ -5,6 +5,7 @@ Right now the fragments are like the corresponding controller and view combined,
 * All of the fragments
 * Databases for those fragments
 * Final design of basic model classes
+* Adapters for the Admin and organiser browsing
 
 # Event Page
 ### Event
