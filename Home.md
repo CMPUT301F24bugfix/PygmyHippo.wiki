@@ -29,7 +29,7 @@ Welcome to the PygmyHippo wiki!
    - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-2-&-3:-Storyboard)
    - [Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Sprint-Planning-and-Reviews)
    - Demonstration
-   - [Tools Used](##
+   - [Tools Used](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki#tools-used)
 - [Part 4](https://ualberta-cmput301.github.io/projects/project_part4.html)
 
 ## How to do work:
