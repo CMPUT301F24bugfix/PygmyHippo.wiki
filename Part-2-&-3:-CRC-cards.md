@@ -115,6 +115,13 @@ Right now the fragments are like the corresponding controller and view combined,
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Adds new events created by an organiser to Database|<a href="#DBHandler">DBHandler</a>|
+||<a href="#PostEventFragment">Post Event Fragment</a>|
+
+### ImageStorage
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Adds and updates event image to Database|<a href="#DBHandler">DBHandler</a>|
+||<a href="#PostEventFragment">Post Event Fragment</a>|
 
 # All Page
 
