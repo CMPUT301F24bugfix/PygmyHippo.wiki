@@ -13,8 +13,13 @@ Current minutes: James -> Next minutes: Katharine
 - Project part 4 on Dec. 2nd
 
 ### Topics
-- Topic 1
-- Round Table
+- What did everyone do
+- Sprint retrospective
+- How to fix UI testing
+- Should we tighten restrictions on PR merging (Kori)
+- What is the plan to meet the last project deadline 
+- What is everyone's goals for the next sprint (should we try to get as much done this reading week?)
+- Next meeting where and when?
 
 ### Topics Covered
 - Topic 1
