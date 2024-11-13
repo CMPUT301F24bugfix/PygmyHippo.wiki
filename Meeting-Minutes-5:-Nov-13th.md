@@ -1,6 +1,6 @@
 Current chair: Avreet -> Next Chair: James
 
-Current minutes: James -> Next minutes: Griffin
+Current minutes: James -> Next minutes: katharine
 
 ### Attendance
 - [ ] James
