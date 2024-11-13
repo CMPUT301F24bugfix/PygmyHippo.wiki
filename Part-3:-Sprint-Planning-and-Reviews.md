@@ -97,9 +97,34 @@ Goal: Add final touches to project while we can
 
 Goal: Organize app better in preparation for the final stretch (2 user stories?)
 
-## Planning meeting: Nov 8th
+## Planning meeting: Nov 13th
    - Griffin: TBD
    - Kori: US 02.05.03 and another TBD task
    - Avreet: TBD
    - Katharine: 1.05.01 and 01.05.02 maybe
+   - James: TBD
+
+**What did everyone accomplish?**
+- James: Found potential fix for UI testing
+- Avreet: Tried fixing UI testing
+- Katherine: **US 01.04.03**
+- Griffin: **US 02.01.02**
+- Kori: **US 02.05.03** 
+
+**Sprint retrospective:**
+- Griffin: Deadline was stressful but we did good for what we could finish
+- Katharine: Was busy but we did accomplish what we could
+- James: Looser restrictions we had for the deadline was nice
+- Kori: Was very stressful, tighter PR restrictions in hindsight could have helped us figure out the source of the error for UI testing
+- Avreet: 
+
+# Sprint 5: Nov 13th - Nov 20th
+
+Goal: About 2 user stories each
+
+## Planning meeting: Nov 20th
+   - Griffin: TBD
+   - Kori: US 02.02.02 and Javadocs
+   - Avreet: TBD
+   - Katharine: TBD
    - James: TBD
