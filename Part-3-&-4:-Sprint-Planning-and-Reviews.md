@@ -1,5 +1,7 @@
 Maintain a record of what user stories are planned for each weekly sprint at its start, including who is to work on them. For each intermediate week, in the lab, have a sprint review with your TA mentor and all team members present to review the completed user stories.
 
+# Part 3:
+
 # Sprint 1: Oct 18th - Oct 23rd
 
 Goal: Complete 2 user stories
@@ -118,12 +120,14 @@ Goal: Organize app better in preparation for the final stretch (2 user stories?)
 - Kori: Was very stressful, tighter PR restrictions in hindsight could have helped us figure out the source of the error for UI testing
 - Avreet: 
 
+***
+# Part 4:
 # Sprint 5: Nov 13th - Nov 20th
 
 Goal: About 2 user stories each
 
 ## Planning meeting: Nov 20th
-   - Griffin: TBD
+   - Griffin: Modifying Database Location, US 02.04.02
    - Kori: US 02.02.02 and Javadocs
    - Avreet: TBD
    - Katharine: TBD
