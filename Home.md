@@ -10,7 +10,8 @@ Welcome to the PygmyHippo wiki!
 - [Meeting Minutes 5: Nov 13th](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Meeting-Minutes-5:-Nov-13th)
 
 ## Sprint Planning
-- [Part 3: Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Sprint-Planning-and-Reviews)
+- [Part 3: Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3-&-4:-Sprint-Planning-and-Reviews#part-3)
+- [Part 4: Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3-&-4:-Sprint-Planning-and-Reviews#part-4)
 
 ## Project Milestones
 - [Part 1](https://ualberta-cmput301.github.io/projects/project_part2.html)
