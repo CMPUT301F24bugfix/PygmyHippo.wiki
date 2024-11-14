@@ -27,10 +27,20 @@ Welcome to the PygmyHippo wiki!
    - [Object-Oriented Design](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-UML) 
    - Progress tracking: [Product Backlog](https://github.com/orgs/CMPUT301F24bugfix/projects/2) and [Milestones](https://github.com/CMPUT301F24bugfix/PygmyHippo/milestone/1)
    - [User Interface Mockups](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-2:-CRC-cards) and [Storyboard Sequences](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-2-&-3:-Storyboard)
-   - [Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3:-Sprint-Planning-and-Reviews)
+   - [Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3-&-4:-Sprint-Planning-and-Reviews#part-3)
    - Demonstration
    - [Tools Used](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki#tools-used)
 - [Part 4](https://ualberta-cmput301.github.io/projects/project_part4.html)
+   - Addressing feedback
+   - Code Base of Prototype
+   - Code Documentation
+   - Test Cases
+   - Object-Oriented Design
+   - Product Backlog
+   - User Interface Mockups and Storyboards
+   - [Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3-&-4:-Sprint-Planning-and-Reviews#part-4)
+   - Demonstration
+   - Tool Use
 
 ## How to do work:
    1. Issue is created and added to the project board with an assignee
