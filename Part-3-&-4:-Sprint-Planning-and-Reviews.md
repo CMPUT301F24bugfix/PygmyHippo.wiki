@@ -124,7 +124,7 @@ Goal: Organize app better in preparation for the final stretch (2 user stories?)
 # Part 4:
 # Sprint 5: Nov 13th - Nov 20th
 
-Goal: About 2 user stories each
+Goal: About 2 user stories each, or a task and a user story
 
 ## Planning meeting: Nov 20th
    - Griffin: Modifying Database Location, US 02.04.02
