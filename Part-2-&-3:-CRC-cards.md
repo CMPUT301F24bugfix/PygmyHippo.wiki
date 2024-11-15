@@ -96,6 +96,12 @@ Right now the fragments are like the corresponding controller and view combined,
 |:---|:---:|
 |Shows list of events associated with organiser|
 
+### EventArrayAdapter
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Takes a list of events and formats them based on the content view|<a href="#Event">Event</a>|
+|Formats the listviews for both MyEventsFragments||<a href="#EventDB">EventDB</a>|
+
 ### EventQRViewerFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
