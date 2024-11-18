@@ -66,11 +66,6 @@ Right now the fragments are like the corresponding controller and view combined,
 |Button for deleting QR code and Event|<a href="#EventDB">EventDB</a>|
 |Button for accessing organizer's facility profile||
 
-### EventDB
-|Responsibilities|Collaborators|
-|:---|:---:|
-|Delete event or QR code|<a href="#EventFragment ">EventFragment </a>|
-||<a href="#DBHandler">DBHandler</a>|
 
 # My Events Page
 ### MyEventsPageModel
@@ -117,18 +112,6 @@ Right now the fragments are like the corresponding controller and view combined,
 |:---|:---:|
 |Allows the organizer to post an event|<a href="#Event">Event</a>|
 
-### PostEventDB
-|Responsibilities|Collaborators|
-|:---|:---:|
-|Adds new events created by an organiser to Database|<a href="#DBHandler">DBHandler</a>|
-||<a href="#PostEventFragment">Post Event Fragment</a>|
-
-### ImageStorage
-|Responsibilities|Collaborators|
-|:---|:---:|
-|Adds and updates event image to Database|<a href="#DBHandler">DBHandler</a>|
-||<a href="#PostEventFragment">Post Event Fragment</a>|
-
 # All Page
 
 ### MainAcitivity
@@ -159,34 +142,19 @@ Right now the fragments are like the corresponding controller and view combined,
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays all users in a list.|<a href="#AllUsersAdapter">AllUsersAdapter</a>|
-|Navigates to profile pages with admin permissions.|<a href="#AllUsersDB">AllUsersDB</a>|
+|Navigates to profile pages with admin permissions.|<a href="#EventsDB">EventsDB</a>|
 
 ### AllEventsFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays all events in a list.|<a href="#AllEventsAdapter">AllEventsAdapter</a>|
-|Navigates to event pages with admin permissions|<a href="#AllEventsDB">AllEventsDB</a>|
+|Navigates to event pages with admin permissions|<a href="#EventsDB">EventsDB</a>|
 
 ### AllImagesFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays all images in a list.|<a href="#AllImagesAdapter">AllImagesAdapter</a>|
-|Navigates to relevant pages with admin permissions|<a href="#AllImagesDB">AllImagesDB</a>|
-
-### AllImagesDB
-|Responsibilities|Collaborators|
-|:---|:---:|
-|Queries DB for users, facilities, and events for images.|<a href="#DBHandler">DBHandler</a>|
-
-### AllEventsDB
-|Responsibilities|Collaborators|
-|:---|:---:|
-|Queries DB for events.|<a href="#DBHandler">DBHandler</a>|
-
-### AllUsersDB
-|Responsibilities|Collaborators|
-|:---|:---:|
-|Queries DB for users.|<a href="#DBHandler">DBHandler</a>|
+|Navigates to relevant pages with admin permissions|<a href="#ImageStorage">ImageStorage</a>|
 
 # Facilities
 
@@ -224,16 +192,10 @@ Right now the fragments are like the corresponding controller and view combined,
 |Allows user to update profile informations|<a href="#DBHandler">DBHandler</a>|
 |Updates Account information in the database||
 
-### ProfileDB
-|Responsibilities|Collaborators|
-|:---|:---:|
-|Gets user by accountID|<a href="#DBHandler">DBHandler</a>|
-|Deletes user by accountID||
-
 ### ProfileFragment (User)
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Displays profile information on the app screen|<a href="#ProfileDB">ProfileDB</a>|
+|Displays profile information on the app screen|<a href="#AccountDB">AccountDB</a>|
 
 ### ProfileFragment (Organiser)
 |Responsibilities|Collaborators|
@@ -309,15 +271,28 @@ Right now the fragments are like the corresponding controller and view combined,
 ||<a href="#Account">Account</a>|
 ||<a href="#Event">Event</a>|
 
-### ViewEntrantDB
-|Responsibilities|Collaborators|
-|:---|:---:|
-|Querie Event and Account data used to display the list|<a href="#DBHandler">DBHandler</a>|
-
-# Database
+# Database & Storage
 
 ### DBHandler
 |Responsibilities|Collaborators|
 |:---|:---:|
 |The parent handler that gives all the child handlers the ability to query data||
 |Handles notifications for updates in the database||
+
+### EventDB
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Delete event or QR code|<a href="#EventFragment ">EventFragment </a>|
+||<a href="#DBHandler">DBHandler</a>|
+
+### AccountDB
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Gets user by accountID|<a href="#DBHandler">DBHandler</a>|
+|Deletes user by accountID||
+
+### ImageStorage
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Adds and updates event image to Database|<a href="#DBHandler">DBHandler</a>|
+||<a href="#PostEventFragment">Post Event Fragment</a>|
