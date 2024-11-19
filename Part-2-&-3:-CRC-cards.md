@@ -203,7 +203,7 @@ Right now the fragments are like the corresponding controller and view combined,
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays profile information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
-|Allows editing of account info|<a href="#AccountPageController">AccountPageController</a>|
+|Allows editing of account info|<a href="#AccountDB">AccountDB</a>|
 ||<a href="#AccountPageModel">AccountPageModel</a>|
 ||<a href="#ImageStorage">ImageStorage</a>|
 
