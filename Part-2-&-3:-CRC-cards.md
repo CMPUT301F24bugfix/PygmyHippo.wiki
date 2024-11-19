@@ -196,13 +196,16 @@ Right now the fragments are like the corresponding controller and view combined,
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays profile information on the app screen|<a href="#AccountDB">AccountDB</a>|
+|Allows editing of info|<a href="#ImageStorage">ImageStorage</a>|
+
 
 ### ProfileFragment (Organiser)
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Displays profile information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
-|Displays facility information on the app screen|<a href="#AccountPageController">AccountPageController</a>|
+|Allows editing of account info|<a href="#AccountPageController">AccountPageController</a>|
 ||<a href="#AccountPageModel">AccountPageModel</a>|
+||<a href="#ImageStorage">ImageStorage</a>|
 
 ### NewUserFragment (User)
 |Responsibilities|Collaborators|
