@@ -299,3 +299,4 @@ Right now the fragments are like the corresponding controller and view combined,
 |:---|:---:|
 |Adds and updates event image to Database|<a href="#DBHandler">DBHandler</a>|
 ||<a href="#PostEventFragment">Post Event Fragment</a>|
+||<a href="#ProfileFragment (Organiser)">ProfileFragment (Organiser)</a>|
