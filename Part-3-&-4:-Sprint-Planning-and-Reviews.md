@@ -127,7 +127,7 @@ Goal: Organize app better in preparation for the final stretch (2 user stories?)
 Goal: About 2 user stories each, or a task and a user story
 
 ## Planning meeting: Nov 20th
-   - Griffin: Modifying Database Location, US 02.04.02
+   - Griffin: Database refactor, US 02.04.02
    - Kori: US 02.02.02 and Javadocs
    - Avreet: TBD
    - Katharine: TBD
