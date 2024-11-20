@@ -130,5 +130,5 @@ Goal: About 2 user stories each, or a task and a user story
    - Griffin: Database refactor, US 02.04.02
    - Kori: US 02.02.02, US 01.03.02 and Javadocs
    - Avreet: TBD
-   - Katharine: TBD
+   - Katharine: US 01.05.02, US 01.05.03
    - James: TBD
