@@ -1,6 +1,6 @@
-Current chair: Katharine-> Next Chair: Griffin
+Current chair: James -> Next Chair: Katharine
 
-Current minutes: Griffin-> Next minutes: Kori
+Current minutes: Katharine -> Next minutes: Griffin
 
 ### Attendance
 - [ ] Jen
