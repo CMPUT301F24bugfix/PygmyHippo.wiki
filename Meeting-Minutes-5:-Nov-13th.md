@@ -3,11 +3,11 @@ Current chair: Avreet -> Next Chair: James
 Current minutes: James -> Next minutes: Katharine
 
 ### Attendance
-- [ ] James
-- [ ] Kori
-- [ ] Katharine
-- [ ] Avreet
-- [ ] Griffin
+- [x] James
+- [x] Kori
+- [x] Katharine
+- [x] Avreet
+- [x] Griffin
 
 ### Upcoming deadlines
 - Project part 4 on Dec. 2nd
