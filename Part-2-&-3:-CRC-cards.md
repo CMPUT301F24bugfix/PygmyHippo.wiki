@@ -57,6 +57,8 @@ Right now the fragments are like the corresponding controller and view combined,
 |Show event information (name, facility, location, time, description, cost, picture, status, and leads to entrants)||
 |Draws the lottery|<a href="#MyEventsFragment (Organiser)">MyEventsFragment (Organiser)</a>|
 |Button for accessing organizer's facility profile|<a href="#FaciltyPageView">FaciltyPageView</a>|
+||<a href="#EditEventFragment">EditEventFragment</a>|
+||<a href="#EventQRViewerFragment">EventQRViewerFragment</a>|
 
 ### EventFragment (Admin)
 **Note: In the code these functionalities are combined with EventFragment (User)**
@@ -91,6 +93,13 @@ Right now the fragments are like the corresponding controller and view combined,
 |:---|:---:|
 |Shows list of events associated with organiser|
 
+### EditEventFragment
+|Responsibilities|Collaborators|
+|:---|:---:|
+|Allows an organizer to update the image and other fields of the event|<a href="#EventDB">EventDB</a>|
+||<a href="#EventDB">EventDB</a>|
+||<a href="#ImageStorage">ImageStorage</a>|
+
 ### EventArrayAdapter
 |Responsibilities|Collaborators|
 |:---|:---:|
@@ -100,7 +109,8 @@ Right now the fragments are like the corresponding controller and view combined,
 ### EventQRViewerFragment
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Allows the organiser to display a qr code for an event|<a href="#PostEventFragment">PostEventFragment</a>|
+|Allows the organiser to display a qr code for an event|<a href="#EventDB">EventDB</a>|
+||<a href="#Event">Event</a>|
 
 ### QRFragment
 |Responsibilities|Collaborators|
@@ -111,6 +121,8 @@ Right now the fragments are like the corresponding controller and view combined,
 |Responsibilities|Collaborators|
 |:---|:---:|
 |Allows the organizer to post an event|<a href="#Event">Event</a>|
+||<a href="#EventDB">EventDB</a>|
+||<a href="#ImageStorage">ImageStorage</a>|
 
 # All Page
 
