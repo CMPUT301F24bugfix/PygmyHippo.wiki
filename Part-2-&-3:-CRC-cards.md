@@ -54,7 +54,7 @@ Right now the fragments are like the corresponding controller and view combined,
 ### EventFragment (Organizer)
 |Responsibilities|Collaborators|
 |:---|:---:|
-|Show event information (name, facility, location, time, description, cost, picture, status, and leads to entrants)||
+|Show event information (name, facility, location, time, description, cost, picture, status, and leads to entrants)|<a href="#EventDB">EventDB</a>|
 |Draws the lottery|<a href="#MyEventsFragment (Organiser)">MyEventsFragment (Organiser)</a>|
 |Button for accessing organizer's facility profile|<a href="#FaciltyPageView">FaciltyPageView</a>|
 ||<a href="#EditEventFragment">EditEventFragment</a>|
