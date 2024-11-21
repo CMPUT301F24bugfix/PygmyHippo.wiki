@@ -38,7 +38,8 @@ Current minutes: Katharine -> Next minutes: Griffin
 -- what should we test for, navigation?? etc
 -- more verbose the better
 -- firebase testing cant do through unit testing, but should test navigation.... etc
--- ask alex - need firebase testing? discussion forum - do not do it but do we need it?? 
+-- ask alex - need firebase testing? discussion forum - do not do it but do we need it??
+-- need intent and unit testing, make toast when database is updated??, need firebase testing :( apparently... mocking testing 
 -- text fields, nav, buttons priority testing
 - Test
 -- should look like - ActivityScenarioRule - need nav controller rule
