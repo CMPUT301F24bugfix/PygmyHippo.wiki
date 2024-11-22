@@ -132,3 +132,24 @@ Goal: About 2 user stories each, or a task and a user story
    - Avreet: TBD
    - Katharine: US 01.05.02, US 01.05.03
    - James: TBD
+
+**What did everyone accomplish?**
+- James: Fixed UI testing and made a working example, refactored database queries
+- Avreet: fcm notification token, notifications is not working so it will be handed off to james
+- Katherine: no pr yet but almost for accepting waitlist for user
+- Griffin: refactored database, **02.04.02**
+- Kori: **US 02.02.02, US 01.03.02** and made the MyEvents pages 
+
+**Sprint retrospective:**
+Everyone: working on other user stories, notification passed deadline, UI testing? TODOs?
+
+# Sprint 6: Nov 20th - Nov 27th
+
+Goal: Finish all user stories
+
+## Planning meeting: Nov 27th
+   - Griffin: US 03.07.01, 03.03.02, 03.03.01
+   - Kori: US 02.01.03, 01.02.01, entrant image handling, and more depending
+   - Avreet: TODOs and UI testing
+   - Katharine: US 01.05.01, 01.05.02, 01.05.03
+   - James: US 01.04.01, 01.04.02, 02.05.01, 02.07.01, 02.07.02, 02.07.03
