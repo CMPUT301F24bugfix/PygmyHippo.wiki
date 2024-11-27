@@ -153,3 +153,12 @@ Goal: Finish all user stories
    - Avreet: TODOs and UI testing
    - Katharine: US 01.05.01, 01.05.02, 01.05.03
    - James: US 01.04.01, 01.04.02, 02.05.01, 02.07.01, 02.07.02, 02.07.03
+## Igor and Ethan join 23rd, new tasks:
+   - Griffin: US 03.07.01, 03.03.02, 03.03.01
+   - Kori: US 02.01.03, 01.02.01, entrant image handling, and more depending
+   - Avreet: TODOs and User UI Tests
+   - Katharine: US 01.05.01, 01.05.02, 01.05.03
+   - James: US 01.04.01, 01.04.02
+   - Igor: 02.05.01, 02.07.01, 02.07.02, 02.07.03
+   - Ethan: Organiser UI test, changing date feild to date picker
+
