@@ -20,6 +20,7 @@ Current minutes: Griffin
 - What everyone did?
 - Sprint restrospective
 - Alex feedback:
+```
 Feedback
 All feedback is addressed.
 Code base/prototype
@@ -43,6 +44,7 @@ Tool Use
 Most team members use GitHub regularly and consistently. Use of Issues is obvious. Commits/merges/PRs are small and frequent. Commit messages are helpful information for teammates. Well organized repository and branches.
 Relative Quality
 Excellent quality with minor improvements needed.
+``
 - How are we finishing this? task division (show project board)
 - Round table
 
