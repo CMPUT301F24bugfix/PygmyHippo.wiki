@@ -19,7 +19,7 @@ Current minutes: Griffin
 - New members Igor and Ethan
 - What everyone did?
 - Sprint restrospective
-- Alex feedback
+- Alex feedback:
 ```
 Feedback
 All feedback is addressed.
