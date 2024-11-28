@@ -170,5 +170,23 @@ Goal: Finish all user stories
 - Griffin: Delete image, Delete hashdata, Delete facility **US 01.05.01**, **US 01.05.02**, **US 01.05.03**
 - Igor: Met with james, working on notifications, cancelled, waitlisted, chosen etc etc.
 - Ethan: UI testing for organiser side, and changed date to datepicker **pr in review**
+
 **Sprint retrospective:**
+-James: Seems good
+- Kori: Nice seeing everything come together, more productive sprint so far.
+- Katharine: Productive, will work more since the deadline is so close
+- Avreet: Everything we was fine it was good
+- Griffin: Profile Fragments were annoying 
+-Igor: More ogranised, sick schema, more struture
+- Ethan: Just joined, but more organised than last group
+
+# Sprint 7: Nov 20th - Dec 2nd
+## Planning meeting: Nov 30th
+- Ethan: Some refactoring of UI tests if needed, adding more unique event names, 
+- Kori: Verify entrant and lottery, go through some ToDos, and comments
+- Avreet: Finish UI User test before Friday, Firebase testing for the User (deadline friday)
+- James: User stories notifications
+- Katharine: figure out where well meet, Figma
+- Griffin: GitHub, go thought and double check user stories, work on the script for the Demo
+- Igor: On notifications
 
