@@ -49,34 +49,34 @@ Excellent quality with minor improvements needed.
 - Round table
 
 ### Topics Covered
-- What everyone did?
-James: talked to Igor about notifications, 2:4 split, james finished the 2, dont know about igor, we may divide up those remaining user stories, added rejected to entrant.
-Kori: image handling for list of organizer, refactored facility, creating new user, nav in final stages. Could rejected mess with lottery and filtering? Will have to fix lottery logic.
-Katharine: single events page, pick to accept or decline, pending etc etc.
-Avreet: 50% done with UI testing for user, new laptop so that his old tests are
-Griffin: Delete image, Delete hashdata, Delete facility, 
-Igor: Met with james, working on notifications, cancelled, waitlisted, chosen etc etc.
-Ethan: UI testing for organiser side
+What everyone did?
+- James: talked to Igor about notifications, 2:4 split, james finished the 2, dont know about igor, we may divide up those remaining user stories, added rejected to entrant.
+- Kori: image handling for list of organizer, refactored facility, creating new user, nav in final stages. Could rejected mess with lottery and filtering? Will have to fix lottery logic.
+- Katharine: single events page, pick to accept or decline, pending etc etc.
+- Avreet: 50% done with UI testing for user, new laptop so that his old tests are
+- Griffin: Delete image, Delete hashdata, Delete facility, 
+- Igor: Met with james, working on notifications, cancelled, waitlisted, chosen etc etc.
+- Ethan: UI testing for organiser side
 
-- Sprint retrospective
-James: Seems good
-Kori: Nice seeing everything come together, more productive sprint so far.
-Katharine: Productive, will work more since the deadline is so close
-Avreet: Everything we was fine it was good
-Griffin: Profile Fragments 
-Igor: More ogranised, sick sigma, more struture
-Ethan: Just joined, but more organised than last group
+Sprint retrospective
+-James: Seems good
+- Kori: Nice seeing everything come together, more productive sprint so far.
+- Katharine: Productive, will work more since the deadline is so close
+- Avreet: Everything we was fine it was good
+- Griffin: Profile Fragments were annoying 
+-Igor: More ogranised, sick sigma, more struture
+- Ethan: Just joined, but more organised than last group
 
-- Alex feedback: 
-Focus on javadocs, and testing early on mostly address the feedback.
+Alex feedback: 
+- Focus on javadocs, and testing early on mostly address the feedback.
 
-- What were working on before the deadline
-Ethan: some refactoring of UI tests if needed
-Kori: Verify entrant and lottery, go through some ToDos, Comments
-Avreet: Finish UI User test before Friday, Firebase testing for the User (deadline friday)
-James: User stories notifications
-Katharine: Work on a "script" for the demo, figure out where well meet, Figma
-Griffin: GitHub, go thought and double check user stories, Figma
-Igor: On notifications
+What were working on before the deadline
+- Ethan: some refactoring of UI tests if needed
+- Kori: Verify entrant and lottery, go through some ToDos, Comments
+- Avreet: Finish UI User test before Friday, Firebase testing for the User (deadline friday)
+- James: User stories notifications
+- Katharine: Work on a "script" for the demo, figure out where well meet, Figma
+- Griffin: GitHub, go thought and double check user stories, Figma
+- Igor: On notifications
 
-Deadline Satuarday
+Deadline Saturday
