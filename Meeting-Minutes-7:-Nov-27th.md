@@ -75,8 +75,8 @@ What were working on before the deadline
 - Kori: Verify entrant and lottery, go through some ToDos, Comments
 - Avreet: Finish UI User test before Friday, Firebase testing for the User (deadline friday)
 - James: User stories notifications
-- Katharine: Work on a "script" for the demo, figure out where well meet, Figma
-- Griffin: GitHub, go thought and double check user stories, Figma
+- Katharine: figure out where well meet, Figma
+- Griffin: GitHub, go thought and double check user stories,  work on the script for the Demo
 - Igor: On notifications
 
 Deadline Saturday
