@@ -3,13 +3,13 @@ Current chair: Kathaine
 Current minutes: Griffin
 
 ### Attendance
-- [ ] James
-- [ ] Kori
-- [ ] Katharine
-- [ ] Avreet
-- [ ] Griffin
-- [ ] Igor
-- [ ] Ethan
+- [x] James
+- [x] Kori
+- [x] Katharine
+- [x] Avreet
+- [x] Griffin
+- [x] Igor
+- [x] Ethan
 
 ### Upcoming deadlines
 - Projet Part 4: Dec 2nd 
