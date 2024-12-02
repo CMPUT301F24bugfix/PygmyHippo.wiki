@@ -34,16 +34,16 @@ Welcome to the PygmyHippo wiki!
    - Demonstration
    - [Tools Used](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki#tools-used)
 - [Part 4](https://ualberta-cmput301.github.io/projects/project_part4.html)
-   - Addressing feedback
-   - Code Base of Prototype
+   - [Addressing feedback](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-4:-Addressing-Feedback)
+   - [Code Base of Prototype](https://github.com/CMPUT301F24bugfix/PygmyHippo)
    - Code Documentation
-   - Test Cases
+   - [Test Cases](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki#testing)
    - Object-Oriented Design
    - Product Backlog
    - User Interface Mockups and Storyboards
    - [Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3-&-4:-Sprint-Planning-and-Reviews#part-4)
    - Demonstration
-   - Tool Use
+   - [Tools Used](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki#tools-used)
 
 ## How to do work:
    1. Issue is created and added to the project board with an assignee
@@ -93,8 +93,7 @@ Welcome to the PygmyHippo wiki!
    - Project board and Milestones for progress tracking
 
 ## Testing:
-- We have unit tests all of our model data classes (and some for testing the lottery draw and list filtering)
-- We have UI tests for most fragments
-- With as a requirement for our PRs we tried to include testing, this greatly helped us with test coverage
-- We have recordings of some [manual tests](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Manual-testing-Storyboard-demo)
+- We have unit tests all of our model data classes
+- We have UI tests for all fragments
+- As a requirement for our PRs we tried to include testing, this greatly helped us with test coverage
 
