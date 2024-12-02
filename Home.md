@@ -38,7 +38,7 @@ Welcome to the PygmyHippo wiki!
    - [Code Base of Prototype](https://github.com/CMPUT301F24bugfix/PygmyHippo)
    - Code Documentation
    - [Test Cases](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki#testing)
-   - Object-Oriented Design
+   - [Object-Oriented Design](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-4:-UML)
    - [Product Backlog](https://github.com/orgs/CMPUT301F24bugfix/projects/2)
    - [User Interface Mockups and Storyboards](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-4:-Storyboarding)
    - [Sprint Planning and Reviews](https://github.com/CMPUT301F24bugfix/PygmyHippo/wiki/Part-3-&-4:-Sprint-Planning-and-Reviews#part-4)
