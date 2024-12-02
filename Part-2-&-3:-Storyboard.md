@@ -1,11 +1,11 @@
-## [User Preface](https://github.com/user-attachments/assets/688aed98-ee68-442b-94a2-3fda4049238a)
-![User](https://github.com/user-attachments/assets/688aed98-ee68-442b-94a2-3fda4049238a)
+## [User Preface](https://github.com/user-attachments/assets/92edd96c-0c2a-4fd8-96ea-fb3e57cb08a8)
+![User](https://github.com/user-attachments/assets/92edd96c-0c2a-4fd8-96ea-fb3e57cb08a8)
 
-## [Organiser Preface](https://github.com/user-attachments/assets/00d9ca50-5acc-4ae7-b9e3-dfbc6fad9a0d)
-![Organiser](https://github.com/user-attachments/assets/00d9ca50-5acc-4ae7-b9e3-dfbc6fad9a0d)
+## [Organiser Preface](https://github.com/user-attachments/assets/001beba2-3408-4401-b114-9f808add411a)
+![Organiser](https://github.com/user-attachments/assets/001beba2-3408-4401-b114-9f808add411a)
 
-## [Admin Preface](https://github.com/user-attachments/assets/410e2abb-8003-4c55-ab78-98774eabc033)
-![Admin](https://github.com/user-attachments/assets/410e2abb-8003-4c55-ab78-98774eabc033)
+## [Admin Preface](https://github.com/user-attachments/assets/77ede681-a0cd-4b46-975e-187fee784a0d)
+![Admin](https://github.com/user-attachments/assets/77ede681-a0cd-4b46-975e-187fee784a0d)
 
-## [Diagram of Major Layouts](https://github.com/user-attachments/assets/b8b8c13e-d2ce-4693-b1df-6ff686737dff)
-![Diagram of layouts (1)](https://github.com/user-attachments/assets/b8b8c13e-d2ce-4693-b1df-6ff686737dff)
+## [Diagram of Major Layouts](https://github.com/user-attachments/assets/68c4bf3b-46a2-4425-a2f2-61af298f280c)
+![Diagram of layouts](https://github.com/user-attachments/assets/68c4bf3b-46a2-4425-a2f2-61af298f280c)
