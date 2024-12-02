@@ -2,5 +2,5 @@ Note: Any fragment or class that isn't in the UML hasn't been added because it d
 
 Access source diagram: [Source UML](https://drive.google.com/file/d/11mWBm0JmifDqCy7MJHijSQ3drCAQO-Qm/view?usp=sharing)
 
-## [UML](https://github.com/user-attachments/assets/19507779-e581-4028-b594-6b08969ccf90):
-![CMPUT 301 - UML Diagram drawio](https://github.com/user-attachments/assets/19507779-e581-4028-b594-6b08969ccf90)
+## [UML](https://github.com/user-attachments/assets/25c68589-3638-4a77-b145-79962a8c7f44):
+![image](https://github.com/user-attachments/assets/25c68589-3638-4a77-b145-79962a8c7f44)
