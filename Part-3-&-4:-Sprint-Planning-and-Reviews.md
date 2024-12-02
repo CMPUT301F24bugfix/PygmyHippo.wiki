@@ -190,3 +190,6 @@ Goal: Finish all user stories
 - Griffin: GitHub, go thought and double check user stories, work on the script for the Demo
 - Igor: On notifications
 
+## Retrospective
+No retrospective since no meeting at the end of th e
+
