@@ -181,7 +181,7 @@ Goal: Finish all user stories
 - Ethan: Just joined, but more organised than last group
 
 # Sprint 7: Nov 20th - Dec 2nd
-## Planning meeting: Nov 30th
+## Planning meeting: None
 - Ethan: Some refactoring of UI tests if needed, adding more unique event names, 
 - Kori: Verify entrant and lottery, go through some ToDos, and comments
 - Avreet: Finish UI User test before Friday, Firebase testing for the User (deadline friday)
