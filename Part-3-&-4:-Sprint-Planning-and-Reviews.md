@@ -165,9 +165,9 @@ Goal: Finish all user stories
 **What did everyone accomplish?**
 - James: talked to Igor about notifications, 2:4 split, james finished the 2, dont know about igor, we may divide up those remaining user stories, added rejected to entrant. **US 01.04.01**, **US 01.04.02**
 - Kori: image handling for list of organizer, refactored facility, creating new user, nav in final stages. Could rejected mess with lottery and filtering? Will have to fix lottery logic. **US 02.01.03**, **US 01.02.01**
-- Katharine: single events page, pick to accept or decline, pending etc etc.
+- Katharine: single events page, pick to accept or decline, pending etc etc. **US 01.05.01**, **US 01.05.02**, **US 01.05.03**
 - Avreet: 50% done with UI testing for user, he got a new laptop so his old uncommited code was lost.
-- Griffin: Delete image, Delete hashdata, Delete facility **US 01.05.01**, **US 01.05.02**, **US 01.05.03**
+- Griffin: Delete image, Delete hashdata, Delete facility **US 03.07.01**, **03.03.02**, **03.03.01**
 - Igor: Met with james, working on notifications, cancelled, waitlisted, chosen etc etc.
 - Ethan: UI testing for organiser side, and changed date to datepicker **pr in review**
 
