@@ -153,7 +153,7 @@ Goal: Finish all user stories
    - Avreet: TODOs and UI testing
    - Katharine: US 01.05.01, 01.05.02, 01.05.03
    - James: US 01.04.01, 01.04.02, 02.05.01, 02.07.01, 02.07.02, 02.07.03
-## Igor and Ethan join 23rd, new tasks: Nov 27th
+** Igor and Ethan join 23rd, new tasks: Nov 27th**
    - Griffin: US 03.07.01, 03.03.02, 03.03.01
    - Kori: US 02.01.03, 01.02.01, entrant image handling, and more depending
    - Avreet: TODOs and User UI Tests
@@ -190,6 +190,15 @@ Goal: Finish all user stories
 - Griffin: GitHub, go thought and double check user stories, work on the script for the Demo
 - Igor: On notifications
 
-## Retrospective
-No retrospective since no meeting at the end of th e
+** What did we accomplish **
+- Ethan: Refactord UI tests, ensured that storyboard is accurate for Organiser and Admin.
+- Kori: Verified lottery, Bug fixes, UI testing.
+- Avreet: Nothing
+- James: **US 01.04.02**, and **US 01.04.01**.
+- Katharine: Booked a room for our meeting.
+- Griffin: Updated our Wiki to be easier to navigate, fixed bugs.
+- Igor: **US 02.07.03**, **US 02.07.02**, **US 02.07.01**, and **US 02.05.01**. Worked on some UI tests too.
+
+** Retrospective **
+No retrospective since no meeting at the end
 
