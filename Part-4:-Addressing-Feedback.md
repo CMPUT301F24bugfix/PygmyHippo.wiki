@@ -1,0 +1,4 @@
+- [x] UI Testing
+   - We focused on UI testing early on in this part so we now have working UI tests for all our fragments
+- [ ] Javadocs generation
+   - We tried to get this done early on, we asked for help from TAs but we were unable to complete this by the deadline. All our classes are documented in the propper style, our javadocs just don't generate.
