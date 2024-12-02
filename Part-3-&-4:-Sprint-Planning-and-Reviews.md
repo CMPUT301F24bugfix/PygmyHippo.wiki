@@ -172,7 +172,7 @@ Goal: Finish all user stories
 - Ethan: UI testing for organiser side, and changed date to datepicker **pr in review**
 
 **Sprint retrospective:**
--James: Seems good
+- James: Seems good
 - Kori: Nice seeing everything come together, more productive sprint so far.
 - Katharine: Productive, will work more since the deadline is so close
 - Avreet: Everything we was fine it was good
@@ -193,7 +193,7 @@ Goal: Finish all user stories
 **What did we accomplish**
 - Ethan: Refactord UI tests, ensured that storyboard is accurate for Organiser and Admin.
 - Kori: Verified lottery, Bug fixes, UI testing.
-- Avreet: Nothing
+- Avreet: Nothing. (Did not complete UI test)
 - James: **US 01.04.02**, and **US 01.04.01**.
 - Katharine: Booked a room for our meeting.
 - Griffin: Updated our Wiki to be easier to navigate, fixed bugs.
