@@ -190,7 +190,7 @@ Goal: Finish all user stories
 - Griffin: GitHub, go thought and double check user stories, work on the script for the Demo
 - Igor: On notifications
 
-** What did we accomplish **
+**What did we accomplish**
 - Ethan: Refactord UI tests, ensured that storyboard is accurate for Organiser and Admin.
 - Kori: Verified lottery, Bug fixes, UI testing.
 - Avreet: Nothing
@@ -199,6 +199,6 @@ Goal: Finish all user stories
 - Griffin: Updated our Wiki to be easier to navigate, fixed bugs.
 - Igor: **US 02.07.03**, **US 02.07.02**, **US 02.07.01**, and **US 02.05.01**. Worked on some UI tests too.
 
-** Retrospective **
+**Retrospective**
 No retrospective since no meeting at the end
 
